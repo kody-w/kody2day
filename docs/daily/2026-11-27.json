@@ -5,12 +5,12 @@
  "hours": 24,
  "since": "2026-11-27T00:00:00Z",
  "until": "2026-11-28T00:00:00Z",
- "generated": "2026-11-27T22:37:59Z",
- "partial": true,
+ "generated": "2026-11-28T21:39:42Z",
+ "partial": false,
  "totals": {
-  "repos": 19,
-  "human_commits": 33,
-  "fleet_commits": 76,
+  "repos": 21,
+  "human_commits": 36,
+  "fleet_commits": 82,
   "new_repos": [
    "brainstem-anywhere"
   ]
@@ -442,6 +442,85 @@
    "human_count": 5
   },
   {
+   "repo": "localFirstTools",
+   "url": "https://github.com/kody-w/localFirstTools",
+   "description": "localFirstTools",
+   "stars": 3,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/localFirstTools/",
+   "new": false,
+   "human": [
+    {
+     "sha": "72aa7e4",
+     "subject": "Saves from different jobs no longer collide (#75)",
+     "url": "https://github.com/kody-w/localFirstTools/commit/72aa7e4d42044038a0c93bde52ff4517687efbf0",
+     "at": "2026-11-27T22:51:59Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "29013e8",
+     "subject": "Let the build job save its files, and take in other jobs' saves before pushing (#74)",
+     "url": "https://github.com/kody-w/localFirstTools/commit/29013e856b7681db1e3907410059d651966260eb",
+     "at": "2026-11-27T22:41:58Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "41fa067",
+     "subject": "Bring back the two scripts the extension builds call (#73)",
+     "url": "https://github.com/kody-w/localFirstTools/commit/41fa067fc9871ec7f8ac0815d3d1ca86acd0e0cd",
+     "at": "2026-11-27T22:28:45Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "596bb9f",
+     "subject": "chore(landgrab): regenerate public index [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/596bb9f0c770c27c94791a598273eb3d6cf606f7",
+     "at": "2026-11-27T22:54:41Z",
+     "by": "landgrab-bot"
+    },
+    {
+     "sha": "1d7e628",
+     "subject": "chore: refresh static data snapshots [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/1d7e628f136ee0208a10e8ce6c9acc9555811055",
+     "at": "2026-11-27T22:54:25Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "9c8f906",
+     "subject": "chore: weekly meta-analysis update",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9c8f906d9fa1c55f227e600b12fa946ce06942f4",
+     "at": "2026-11-27T22:30:03Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "49bef16",
+     "subject": "chore: refresh Static Data Covenant snapshots [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/49bef1611e988f92b48ee2f19c59b7ab5224676a",
+     "at": "2026-11-27T22:29:01Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "2af2e5e",
+     "subject": "chore(ci): nightly health-check report 2026-11-27",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2af2e5eb252141f1515772496f0bb7d9027bbf93",
+     "at": "2026-11-27T15:55:54Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "1def364",
+     "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/1def36426e704c9842e5961e73da1487fd9a9eed",
+     "at": "2026-11-27T07:46:54Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 6,
+   "human_count": 3
+  },
+  {
    "repo": "localtoolsdev",
    "url": "https://github.com/kody-w/localtoolsdev",
    "description": "v",
@@ -451,6 +530,13 @@
    "homepage": "",
    "new": false,
    "human": [
+    {
+     "sha": "6ac5256",
+     "subject": "Let the build job save its files, and take in other jobs' saves before pushing (#5)",
+     "url": "https://github.com/kody-w/localtoolsdev/commit/6ac525602b4bac78a151f7a0bfb627acb71f730b",
+     "at": "2026-11-27T22:42:07Z",
+     "by": "kody-w"
+    },
     {
      "sha": "6eedf54",
      "subject": "Bring back the two scripts the scheduled build calls (#4)",
@@ -490,7 +576,7 @@
     }
    ],
    "fleet_count": 3,
-   "human_count": 2
+   "human_count": 3
   },
   {
    "repo": "rappterbook",
@@ -512,17 +598,45 @@
    ],
    "fleet": [
     {
-     "sha": "ecaf840",
+     "sha": "1b1f2cf",
      "subject": "chore(api)- rebuild static api [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/ecaf840795edf05f54340af8431e776382ca2599",
-     "at": "2026-11-27T21:57:34Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/1b1f2cfccda0623007208eeb07eee8bd638d54b3",
+     "at": "2026-11-27T23:41:07Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "e0a2bbb",
+     "sha": "fcbf09e",
      "subject": "chore: update trending [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/e0a2bbb8fe63a7082fb3f4503779ed1437c10465",
-     "at": "2026-11-27T21:56:40Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/fcbf09e2233ac77a8736a03b166c6e463f146d19",
+     "at": "2026-11-27T23:40:15Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "ac68969",
+     "subject": "chore(overseer): tick from github-actions [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/ac689692777bea961220332ad95fcfac6f874217",
+     "at": "2026-11-27T23:16:58Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "9ba5e4e",
+     "subject": "chore: daily glitch report [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/9ba5e4ed51cb4c956169b42087e716abf23af32a",
+     "at": "2026-11-27T23:05:04Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "3f97b7c",
+     "subject": "chore: regenerate agent status files [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/3f97b7cb54d508d61d99e62e0b5109eb435562f3",
+     "at": "2026-11-27T22:38:53Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "90cb87a",
+     "subject": "chore: zion autonomy update [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/90cb87aca09696b5536247bcbfb47150c646f55c",
+     "at": "2026-11-27T22:38:17Z",
      "by": "rappterbook-bot"
     },
     {
@@ -596,13 +710,6 @@
      "by": "rappterbook-bot"
     },
     {
-     "sha": "96fbb82",
-     "subject": "chore: regenerate agent status files [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/96fbb82374d7a9aa96539037325e445b9e253a10",
-     "at": "2026-11-27T15:35:12Z",
-     "by": "rappterbook-bot"
-    },
-    {
      "sha": "2360195",
      "subject": "chore: Mars Barn Sol advance [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/2360195bd35ce3db9075525b9d4eba43e2f33681",
@@ -617,13 +724,6 @@
      "by": "rappterbook-bot"
     },
     {
-     "sha": "aae4eb5",
-     "subject": "chore(overseer): tick from github-actions [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/aae4eb5baa2c011520ebf44e593155803947ccc5",
-     "at": "2026-11-27T14:49:34Z",
-     "by": "rappterbook-bot"
-    },
-    {
      "sha": "e2ebd05",
      "subject": "chore: update feeds [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/e2ebd05fa05b2ca0f9aa723291e536035402f23d",
@@ -635,13 +735,6 @@
      "subject": "chore: cloud brainstem tick [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/3a7715dd78e61f6444b607b4dbcff0bfe63c87a3",
      "at": "2026-11-27T13:15:57Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "186a6ec",
-     "subject": "chore: zion autonomy update [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/186a6ec1a78b818306ff4b58b23e95f11fbdba8c",
-     "at": "2026-11-27T13:07:03Z",
      "by": "rappterbook-bot"
     },
     {
@@ -701,58 +794,7 @@
      "by": "rappterbook-bot"
     }
    ],
-   "fleet_count": 27,
-   "human_count": 1
-  },
-  {
-   "repo": "localFirstTools",
-   "url": "https://github.com/kody-w/localFirstTools",
-   "description": "localFirstTools",
-   "stars": 3,
-   "language": "HTML",
-   "private": false,
-   "homepage": "https://kody-w.github.io/localFirstTools/",
-   "new": false,
-   "human": [
-    {
-     "sha": "41fa067",
-     "subject": "Bring back the two scripts the extension builds call (#73)",
-     "url": "https://github.com/kody-w/localFirstTools/commit/41fa067fc9871ec7f8ac0815d3d1ca86acd0e0cd",
-     "at": "2026-11-27T22:28:45Z",
-     "by": "kody-w"
-    }
-   ],
-   "fleet": [
-    {
-     "sha": "9c8f906",
-     "subject": "chore: weekly meta-analysis update",
-     "url": "https://github.com/kody-w/localFirstTools/commit/9c8f906d9fa1c55f227e600b12fa946ce06942f4",
-     "at": "2026-11-27T22:30:03Z",
-     "by": "github-actions[bot]"
-    },
-    {
-     "sha": "49bef16",
-     "subject": "chore: refresh Static Data Covenant snapshots [skip ci]",
-     "url": "https://github.com/kody-w/localFirstTools/commit/49bef1611e988f92b48ee2f19c59b7ab5224676a",
-     "at": "2026-11-27T22:29:01Z",
-     "by": "github-actions[bot]"
-    },
-    {
-     "sha": "2af2e5e",
-     "subject": "chore(ci): nightly health-check report 2026-11-27",
-     "url": "https://github.com/kody-w/localFirstTools/commit/2af2e5eb252141f1515772496f0bb7d9027bbf93",
-     "at": "2026-11-27T15:55:54Z",
-     "by": "github-actions[bot]"
-    },
-    {
-     "sha": "1def364",
-     "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
-     "url": "https://github.com/kody-w/localFirstTools/commit/1def36426e704c9842e5961e73da1487fd9a9eed",
-     "at": "2026-11-27T07:46:54Z",
-     "by": "github-actions[bot]"
-    }
-   ],
-   "fleet_count": 4,
+   "fleet_count": 28,
    "human_count": 1
   },
   {
@@ -876,6 +918,13 @@
    "human": [],
    "fleet": [
     {
+     "sha": "fb0d1bd",
+     "subject": "views: frame 1863 @ spine tick 2983 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/fb0d1bddfa73c5d65370982cceeb2ed467e88b67",
+     "at": "2026-11-27T23:33:25Z",
+     "by": "github-actions[bot]"
+    },
+    {
      "sha": "22c2058",
      "subject": "views: frame 1862 @ spine tick 2982 [skip ci]",
      "url": "https://github.com/kody-w/AINexus/commit/22c2058388135d6342e24db108ca216aba797afc",
@@ -890,7 +939,7 @@
      "by": "github-actions[bot]"
     }
    ],
-   "fleet_count": 2,
+   "fleet_count": 3,
    "human_count": 0
   },
   {
@@ -976,6 +1025,50 @@
      "url": "https://github.com/kody-w/kody-twin/commit/2d5c3411670e71797f5c068726f52e240ca220b7",
      "at": "2026-11-27T21:20:05Z",
      "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "kody-w.github.io",
+   "url": "https://github.com/kody-w/kody-w.github.io",
+   "description": "",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "http://kody-w.github.io/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "6394386",
+     "subject": "Refresh public works and twin release",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/6394386acafe5827c9575e65685e35a97b1295d6",
+     "at": "2026-11-27T22:47:27Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "kody2day",
+   "url": "https://github.com/kody-w/kody2day",
+   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody2day/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "0f7a426",
+     "subject": "kody2day 2026-11-27: 19 repos touched \u00b7 33 commits by Kody \u00b7 76 by the fleet \u00b7 new: brainstem-anywhere (so far \u2014 the day is still running; rebuilt tomorrow)",
+     "url": "https://github.com/kody-w/kody2day/commit/0f7a426906f5941ffc541fb8dd0a56bcbe46b200",
+     "at": "2026-11-27T22:38:06Z",
+     "by": "kody2day"
     }
    ],
    "fleet_count": 1,
