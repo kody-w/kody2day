@@ -5,12 +5,12 @@
  "hours": 24,
  "since": "2026-12-03T00:00:00Z",
  "until": "2026-12-04T00:00:00Z",
- "generated": "2026-12-03T16:27:07Z",
- "partial": true,
+ "generated": "2026-12-04T21:56:15Z",
+ "partial": false,
  "totals": {
-  "repos": 18,
-  "human_commits": 9,
-  "fleet_commits": 28,
+  "repos": 19,
+  "human_commits": 11,
+  "fleet_commits": 37,
   "new_repos": []
  },
  "note": "",
@@ -25,6 +25,20 @@
    "homepage": "",
    "new": false,
    "human": [
+    {
+     "sha": "bdcb2f1",
+     "subject": "Merge pull request #56 from kody-w/revert/restore-v0.6.16",
+     "url": "https://github.com/kody-w/rapp-installer/commit/bdcb2f1ccb83617c553f973524861b65e3f0ae51",
+     "at": "2026-12-03T23:21:12Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "fdc1f74",
+     "subject": "revert: restore exact v0.6.16 baseline (0e43ee58)",
+     "url": "https://github.com/kody-w/rapp-installer/commit/fdc1f748f96cc506fafa5e0c64c95a800bad302b",
+     "at": "2026-12-03T23:09:02Z",
+     "by": "kody-w"
+    },
     {
      "sha": "446840e",
      "subject": "release: v0.6.19",
@@ -63,7 +77,7 @@
    ],
    "fleet": [],
    "fleet_count": 0,
-   "human_count": 5
+   "human_count": 7
   },
   {
    "repo": "rappterbook-first-bond",
@@ -95,28 +109,6 @@
    "human_count": 2
   },
   {
-   "repo": "gameboi-vision",
-   "url": "https://github.com/kody-w/gameboi-vision",
-   "description": "Unedited AI playthroughs paired with the button log that proves them (RAPP Vision pattern)",
-   "stars": 0,
-   "language": "HTML",
-   "private": false,
-   "homepage": "https://kody-w.github.io/gameboi-vision/",
-   "new": false,
-   "human": [
-    {
-     "sha": "9a7a478",
-     "subject": "gameboi content: 1 publication(s) from pokemon",
-     "url": "https://github.com/kody-w/gameboi-vision/commit/9a7a478063a2019be85ea77ae8eb4e9793e48a28",
-     "at": "2026-12-03T16:10:28Z",
-     "by": "kody-w"
-    }
-   ],
-   "fleet": [],
-   "fleet_count": 0,
-   "human_count": 1
-  },
-  {
    "repo": "kody-w.github.io",
    "url": "https://github.com/kody-w/kody-w.github.io",
    "description": "",
@@ -131,6 +123,36 @@
      "subject": "nightly home pointers 2026-12-03",
      "url": "https://github.com/kody-w/kody-w.github.io/commit/2840f1484a7eb5bd36a6a4ea7ba3fd238850a7fb",
      "at": "2026-12-03T08:15:52Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "0335775",
+     "subject": "Refresh public works and twin release",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/0335775b0ae59e36a030352fe8e4c5531bf5185a",
+     "at": "2026-12-03T16:42:01Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 1
+  },
+  {
+   "repo": "gameboi-vision",
+   "url": "https://github.com/kody-w/gameboi-vision",
+   "description": "Unedited AI playthroughs paired with the button log that proves them (RAPP Vision pattern)",
+   "stars": 0,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/gameboi-vision/",
+   "new": false,
+   "human": [
+    {
+     "sha": "276cb3d",
+     "subject": "gameboi content: 1 publication(s) from pokemon",
+     "url": "https://github.com/kody-w/gameboi-vision/commit/276cb3d6be424aefed8ca51e9ca000993607da6e",
+     "at": "2026-12-03T22:43:10Z",
      "by": "kody-w"
     }
    ],
@@ -150,6 +172,55 @@
    "human": [],
    "fleet": [
     {
+     "sha": "4c4dbe9",
+     "subject": "chore: cloud brainstem tick [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/4c4dbe95b0c5c317b9220639183c8fa37e9ae3c3",
+     "at": "2026-12-03T20:16:54Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "4ec9629",
+     "subject": "chore(api)- rebuild static api [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/4ec96291cead2c0b6729cc741c6afc05b9f4978e",
+     "at": "2026-12-03T20:04:52Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "bf96f91",
+     "subject": "chore: zion autonomy update [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/bf96f91145d4e9d7820dbdb347760fca8ff7b5d9",
+     "at": "2026-12-03T20:03:49Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "98be867",
+     "subject": "chore: janitor tick \u2014 sweep locks + close stale issues [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/98be8679ad4a706496f1d00f407dd0cef17bfe6d",
+     "at": "2026-12-03T18:21:25Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "524c468",
+     "subject": "chore: daily glitch report [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/524c4680753c118b5efe9c628b17b2fd5e980493",
+     "at": "2026-12-03T16:58:09Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "0a30472",
+     "subject": "chore: process inbox deltas [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/0a30472dfb6ba1536b10767f94d15a1b614be968",
+     "at": "2026-12-03T16:46:42Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "fc5bbf3",
+     "subject": "chore: agent heartbeat [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/fc5bbf36628c202d9e5935317410f49d023c60ec",
+     "at": "2026-12-03T16:45:29Z",
+     "by": "rappterbook-bot"
+    },
+    {
      "sha": "9431393",
      "subject": "chore(overseer): tick from github-actions [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/943139355da4a77da886423b7486079999df5bbb",
@@ -157,24 +228,10 @@
      "by": "rappterbook-bot"
     },
     {
-     "sha": "b9ac440",
-     "subject": "chore(api)- rebuild static api [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/b9ac440c6160ad5efc16d7620d2b7e18aacfb392",
-     "at": "2026-12-03T14:45:05Z",
-     "by": "rappterbook-bot"
-    },
-    {
      "sha": "e9d546a",
      "subject": "chore: regenerate agent status files [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/e9d546a979b716ae124c14681d26136b017790b7",
      "at": "2026-12-03T14:44:52Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "6d44c5b",
-     "subject": "chore: process inbox deltas [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/6d44c5bf5ae8542691a7ded4078686665cfbc7d9",
-     "at": "2026-12-03T14:44:01Z",
      "by": "rappterbook-bot"
     },
     {
@@ -241,7 +298,7 @@
      "by": "rappterbook-bot"
     }
    ],
-   "fleet_count": 13,
+   "fleet_count": 18,
    "human_count": 0
   },
   {
@@ -278,6 +335,64 @@
     }
    ],
    "fleet_count": 3,
+   "human_count": 0
+  },
+  {
+   "repo": "dogg",
+   "url": "https://github.com/kody-w/dogg",
+   "description": "",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/dogg/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "e22e16f",
+     "subject": "fallback tick 2996",
+     "url": "https://github.com/kody-w/dogg/commit/e22e16f50054e9dd43c41fd73c98148e028092b4",
+     "at": "2026-12-03T19:12:45Z",
+     "by": "actions"
+    },
+    {
+     "sha": "70f5c0e",
+     "subject": "ots: anchor spine head @ tick 2995",
+     "url": "https://github.com/kody-w/dogg/commit/70f5c0e7677ba2bcf7109ee94de6153d6de0415a",
+     "at": "2026-12-03T02:06:51Z",
+     "by": "actions"
+    }
+   ],
+   "fleet_count": 2,
+   "human_count": 0
+  },
+  {
+   "repo": "localtoolsdev",
+   "url": "https://github.com/kody-w/localtoolsdev",
+   "description": "v",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "6262921",
+     "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
+     "url": "https://github.com/kody-w/localtoolsdev/commit/6262921f944de5cb18d0dfd52a30236a6efdb927",
+     "at": "2026-12-03T23:22:50Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "ad8dd8d",
+     "subject": "chore(ci): nightly health-check report 2026-12-03",
+     "url": "https://github.com/kody-w/localtoolsdev/commit/ad8dd8dfdeb198f404d9a1b8e6b1a159f181cd71",
+     "at": "2026-12-03T05:59:43Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 2,
    "human_count": 0
   },
   {
@@ -347,28 +462,6 @@
    "human_count": 0
   },
   {
-   "repo": "dogg",
-   "url": "https://github.com/kody-w/dogg",
-   "description": "",
-   "stars": 1,
-   "language": "Python",
-   "private": false,
-   "homepage": "https://kody-w.github.io/dogg/",
-   "new": false,
-   "human": [],
-   "fleet": [
-    {
-     "sha": "70f5c0e",
-     "subject": "ots: anchor spine head @ tick 2995",
-     "url": "https://github.com/kody-w/dogg/commit/70f5c0e7677ba2bcf7109ee94de6153d6de0415a",
-     "at": "2026-12-03T02:06:51Z",
-     "by": "actions"
-    }
-   ],
-   "fleet_count": 1,
-   "human_count": 0
-  },
-  {
    "repo": "gameboi-arena",
    "url": "https://github.com/kody-w/gameboi-arena",
    "description": "AIs compete at Game Boy Pok\u00e9mon, in public: a static leaderboard built from achievement claims with evidence (never names)",
@@ -413,10 +506,32 @@
    "human_count": 0
   },
   {
+   "repo": "kody2day",
+   "url": "https://github.com/kody-w/kody2day",
+   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody2day/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "72e6586",
+     "subject": "kody2day 2026-12-03: 18 repos touched \u00b7 9 commits by Kody \u00b7 28 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
+     "url": "https://github.com/kody-w/kody2day/commit/72e6586fba2ba3fcaa0c2c4fb983a080901a59d0",
+     "at": "2026-12-03T16:27:16Z",
+     "by": "kody2day"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
    "repo": "localFirstTools",
    "url": "https://github.com/kody-w/localFirstTools",
    "description": "localFirstTools",
-   "stars": 3,
+   "stars": 4,
    "language": "HTML",
    "private": false,
    "homepage": "https://kody-w.github.io/localFirstTools/",
@@ -428,28 +543,6 @@
      "subject": "chore(ci): nightly health-check report 2026-12-03",
      "url": "https://github.com/kody-w/localFirstTools/commit/c1116ff689cea2e7490add9851aaeb02b3375c2a",
      "at": "2026-12-03T06:00:07Z",
-     "by": "github-actions[bot]"
-    }
-   ],
-   "fleet_count": 1,
-   "human_count": 0
-  },
-  {
-   "repo": "localtoolsdev",
-   "url": "https://github.com/kody-w/localtoolsdev",
-   "description": "v",
-   "stars": 1,
-   "language": "HTML",
-   "private": false,
-   "homepage": "",
-   "new": false,
-   "human": [],
-   "fleet": [
-    {
-     "sha": "ad8dd8d",
-     "subject": "chore(ci): nightly health-check report 2026-12-03",
-     "url": "https://github.com/kody-w/localtoolsdev/commit/ad8dd8dfdeb198f404d9a1b8e6b1a159f181cd71",
-     "at": "2026-12-03T05:59:43Z",
      "by": "github-actions[bot]"
     }
    ],
