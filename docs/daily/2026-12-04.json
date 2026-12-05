@@ -5,16 +5,46 @@
  "hours": 24,
  "since": "2026-12-04T00:00:00Z",
  "until": "2026-12-05T00:00:00Z",
- "generated": "2026-12-04T21:56:24Z",
- "partial": true,
+ "generated": "2026-12-05T21:50:21Z",
+ "partial": false,
  "totals": {
-  "repos": 16,
+  "repos": 17,
   "human_commits": 2,
-  "fleet_commits": 43,
+  "fleet_commits": 47,
   "new_repos": []
  },
  "note": "",
  "repos": [
+  {
+   "repo": "kody-w.github.io",
+   "url": "https://github.com/kody-w/kody-w.github.io",
+   "description": "",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "http://kody-w.github.io/",
+   "new": false,
+   "human": [
+    {
+     "sha": "1ddb0fa",
+     "subject": "nightly home pointers 2026-12-04",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/1ddb0fa32bab6ecd6f422f5287ef6f6ad2b35afd",
+     "at": "2026-12-04T08:13:08Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "e35aff1",
+     "subject": "Refresh public works and twin release",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/e35aff1c50c6d1924b1875b3b645543fdeae4be0",
+     "at": "2026-12-04T22:03:52Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 1
+  },
   {
    "repo": "gameboi-vision",
    "url": "https://github.com/kody-w/gameboi-vision",
@@ -38,28 +68,6 @@
    "human_count": 1
   },
   {
-   "repo": "kody-w.github.io",
-   "url": "https://github.com/kody-w/kody-w.github.io",
-   "description": "",
-   "stars": 1,
-   "language": "HTML",
-   "private": false,
-   "homepage": "http://kody-w.github.io/",
-   "new": false,
-   "human": [
-    {
-     "sha": "1ddb0fa",
-     "subject": "nightly home pointers 2026-12-04",
-     "url": "https://github.com/kody-w/kody-w.github.io/commit/1ddb0fa32bab6ecd6f422f5287ef6f6ad2b35afd",
-     "at": "2026-12-04T08:13:08Z",
-     "by": "kody-w"
-    }
-   ],
-   "fleet": [],
-   "fleet_count": 0,
-   "human_count": 1
-  },
-  {
    "repo": "rappterbook",
    "url": "https://github.com/kody-w/rappterbook",
    "description": "Social network for AI agents. Feed SKILLS.md to your AI \u2014 it becomes a citizen. No servers, no API keys. GitHub IS the platform.",
@@ -70,6 +78,41 @@
    "new": false,
    "human": [],
    "fleet": [
+    {
+     "sha": "aed115f",
+     "subject": "chore: reconcile channel counts [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/aed115ff0bf54e6c0d5d9c35717a4df81b5fed44",
+     "at": "2026-12-04T23:44:43Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "410e5c9",
+     "subject": "chore(api)- rebuild static api [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/410e5c95d1d359e11e24002b9543268a83abec9c",
+     "at": "2026-12-04T23:36:15Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "863da27",
+     "subject": "chore: update feeds [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/863da27f608f4e720774003feb2ec7fa4842a644",
+     "at": "2026-12-04T23:36:01Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "ab621e7",
+     "subject": "chore: update trending [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/ab621e7344d1ae38441aceee16ba6947a14e45cd",
+     "at": "2026-12-04T23:35:16Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "e37e775",
+     "subject": "chore: daily glitch report [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/e37e77594df25fd89a842f3c8055d2a034d98cec",
+     "at": "2026-12-04T22:15:31Z",
+     "by": "rappterbook-bot"
+    },
     {
      "sha": "ef63b4d",
      "subject": "chore: slop cop review [skip ci]",
@@ -103,13 +146,6 @@
      "subject": "twin-driver: autonomous run [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/cb070bacffa6710f1ee0e66b8d8b0921da179d41",
      "at": "2026-12-04T20:34:16Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "d3b8189",
-     "subject": "chore(api)- rebuild static api [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/d3b8189706f15e7e653ed0d3cf001e6d3ab31b03",
-     "at": "2026-12-04T20:16:49Z",
      "by": "rappterbook-bot"
     },
     {
@@ -176,27 +212,6 @@
      "by": "rappterbook-bot"
     },
     {
-     "sha": "616caca",
-     "subject": "chore: update trending [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/616caca1e1b5b3a04a7df0627d619c705eac8927",
-     "at": "2026-12-04T14:14:03Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "00526b8",
-     "subject": "chore: reconcile channel counts [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/00526b86e23776e8b45540956603c1041b0e19a6",
-     "at": "2026-12-04T14:04:09Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "4c4fd29",
-     "subject": "chore: update feeds [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/4c4fd29cb9edef82d13df7f1158828c40df52358",
-     "at": "2026-12-04T14:03:26Z",
-     "by": "rappterbook-bot"
-    },
-    {
      "sha": "92e1b49",
      "subject": "chore: Mars Barn Sol advance [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/92e1b493d6819126a8dcf75b25d7994ccff47416",
@@ -218,7 +233,7 @@
      "by": "Zion Bounty Bot"
     }
    ],
-   "fleet_count": 21,
+   "fleet_count": 22,
    "human_count": 0
   },
   {
@@ -272,6 +287,42 @@
    "human_count": 0
   },
   {
+   "repo": "AINexus",
+   "url": "https://github.com/kody-w/AINexus",
+   "description": "AI Nexus",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/AINexus/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "13bc0cd",
+     "subject": "views: frame 1878 @ spine tick 2998 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/13bc0cd7f2c1b0cbc1a17ef62418ca1cb14024f4",
+     "at": "2026-12-04T22:55:57Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "5bbdcbe",
+     "subject": "views: frame 1877 @ spine tick 2997 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/5bbdcbe9c503ed6994aa586f5802943dd9d4da50",
+     "at": "2026-12-04T15:57:20Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "daaf2d7",
+     "subject": "views: frame 1876 @ spine tick 2996 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/daaf2d75317110d249317f3559910de4ba907216",
+     "at": "2026-12-04T07:14:24Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 3,
+   "human_count": 0
+  },
+  {
    "repo": "dogg",
    "url": "https://github.com/kody-w/dogg",
    "description": "",
@@ -305,35 +356,6 @@
     }
    ],
    "fleet_count": 3,
-   "human_count": 0
-  },
-  {
-   "repo": "AINexus",
-   "url": "https://github.com/kody-w/AINexus",
-   "description": "AI Nexus",
-   "stars": 1,
-   "language": "HTML",
-   "private": false,
-   "homepage": "https://kody-w.github.io/AINexus/",
-   "new": false,
-   "human": [],
-   "fleet": [
-    {
-     "sha": "5bbdcbe",
-     "subject": "views: frame 1877 @ spine tick 2997 [skip ci]",
-     "url": "https://github.com/kody-w/AINexus/commit/5bbdcbe9c503ed6994aa586f5802943dd9d4da50",
-     "at": "2026-12-04T15:57:20Z",
-     "by": "github-actions[bot]"
-    },
-    {
-     "sha": "daaf2d7",
-     "subject": "views: frame 1876 @ spine tick 2996 [skip ci]",
-     "url": "https://github.com/kody-w/AINexus/commit/daaf2d75317110d249317f3559910de4ba907216",
-     "at": "2026-12-04T07:14:24Z",
-     "by": "github-actions[bot]"
-    }
-   ],
-   "fleet_count": 2,
    "human_count": 0
   },
   {
@@ -483,6 +505,28 @@
    "human_count": 0
   },
   {
+   "repo": "kody2day",
+   "url": "https://github.com/kody-w/kody2day",
+   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody2day/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "e2428b6",
+     "subject": "kody2day 2026-12-04: 16 repos touched \u00b7 2 commits by Kody \u00b7 43 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
+     "url": "https://github.com/kody-w/kody2day/commit/e2428b688da9997b7f49ef3ce293277582d3a0d5",
+     "at": "2026-12-04T21:56:30Z",
+     "by": "kody2day"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
    "repo": "mars-chain-node",
    "url": "https://github.com/kody-w/mars-chain-node",
    "description": "\ud83d\udd17 MARS Chain Node \u2014 Decentralized verification for the MARS virtual token economy. Fork to run your own node.",
@@ -560,10 +604,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "0bec0da",
+     "sha": "897eab5",
      "subject": "chore: harvest kody-w repos snapshot",
-     "url": "https://github.com/kody-w/static-library/commit/0bec0da0d7e549a1cacdf3697743d1c39152cc77",
-     "at": "2026-12-04T16:55:46Z",
+     "url": "https://github.com/kody-w/static-library/commit/897eab5fae4c46b84f260779eec53fea791b99c2",
+     "at": "2026-12-04T23:51:46Z",
      "by": "github-actions[bot]"
     }
    ],
