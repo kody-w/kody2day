@@ -5,16 +5,73 @@
  "hours": 24,
  "since": "2026-12-05T00:00:00Z",
  "until": "2026-12-06T00:00:00Z",
- "generated": "2026-12-05T21:50:29Z",
- "partial": true,
+ "generated": "2026-12-06T21:45:49Z",
+ "partial": false,
  "totals": {
-  "repos": 17,
-  "human_commits": 5,
-  "fleet_commits": 45,
+  "repos": 19,
+  "human_commits": 11,
+  "fleet_commits": 48,
   "new_repos": []
  },
  "note": "",
  "repos": [
+  {
+   "repo": "openrappter",
+   "url": "https://github.com/kody-w/openrappter",
+   "description": "\ud83e\udd96 OpenRappter: a creature in your Mac's notch. Hold a key and talk. Local-first, runs on your own Brainstem.",
+   "stars": 7,
+   "language": "Rust",
+   "private": false,
+   "homepage": "https://kody-w.github.io/openrappter/",
+   "new": false,
+   "human": [
+    {
+     "sha": "daaf681",
+     "subject": "Merge pull request #516 from kody-w/v3.0.1",
+     "url": "https://github.com/kody-w/openrappter/commit/daaf68114c01f9d7206fda1e843b14eb20f04bfb",
+     "at": "2026-12-05T23:12:56Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "b9132c2",
+     "subject": "3.0.1: Windows needs box speed fix",
+     "url": "https://github.com/kody-w/openrappter/commit/b9132c2e50ae84f9f487816a0a258bc38c1b7e0d",
+     "at": "2026-12-05T23:10:43Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "8994615",
+     "subject": "Merge pull request #515 from kody-w/windows-needs-speed",
+     "url": "https://github.com/kody-w/openrappter/commit/899461505d9ccefff1adc1f7ea4de8713e84a632",
+     "at": "2026-12-05T23:10:36Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "9ff4f70",
+     "subject": "Windows: the needs box looks again only when a card really changed (system change notice instead of the folder time, which Windows can move on its own)",
+     "url": "https://github.com/kody-w/openrappter/commit/9ff4f701162e4ffe7d55f1515d64de7b68e2dcff",
+     "at": "2026-12-05T23:08:41Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "ebabe56",
+     "subject": "Number the relaunch 3.0.0 so it sorts after the 1.x Bar and 2.x Swift releases (v1.0.0 was already taken)",
+     "url": "https://github.com/kody-w/openrappter/commit/ebabe56bd18f2fb5728574398ac888a437916b87",
+     "at": "2026-12-05T23:00:37Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "4e1e6ee",
+     "subject": "OpenRappter 1.0.0: the relaunch. One small creature that lives on your computer, runs Brainstems, and lets any AI do the work. Old versions: tags legacy-v2-swif",
+     "url": "https://github.com/kody-w/openrappter/commit/4e1e6eecef044fa35ec63f35a9a7edd483223d69",
+     "at": "2026-12-05T22:57:31Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [],
+   "fleet_count": 0,
+   "human_count": 6
+  },
   {
    "repo": "rappterbook",
    "url": "https://github.com/kody-w/rappterbook",
@@ -41,6 +98,20 @@
     }
    ],
    "fleet": [
+    {
+     "sha": "640757e",
+     "subject": "chore(overseer): tick from github-actions [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/640757e8ea406407f5dfb0f4aafe5ec773cca766",
+     "at": "2026-12-05T23:55:18Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "afd3c7e",
+     "subject": "chore: daily glitch report [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/afd3c7e9ee0a039fe804f83c54c4de3b51666155",
+     "at": "2026-12-05T22:05:42Z",
+     "by": "rappterbook-bot"
+    },
     {
      "sha": "95eae17",
      "subject": "chore(api)- rebuild static api [skip ci]",
@@ -133,13 +204,6 @@
      "by": "rappterbook-bot"
     },
     {
-     "sha": "cda8afc",
-     "subject": "chore(overseer): tick from github-actions [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/cda8afc545f0238a2ebc2c7e1c9a1be525d77022",
-     "at": "2026-12-05T17:52:28Z",
-     "by": "rappterbook-bot"
-    },
-    {
      "sha": "070c6c4",
      "subject": "chore: reconcile channel counts [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/070c6c47bfe15dfc2445099aabda364db90ffed3",
@@ -189,30 +253,8 @@
      "by": "rappterbook-bot"
     }
    ],
-   "fleet_count": 21,
+   "fleet_count": 22,
    "human_count": 2
-  },
-  {
-   "repo": "gameboi-vision",
-   "url": "https://github.com/kody-w/gameboi-vision",
-   "description": "Unedited AI playthroughs paired with the button log that proves them (RAPP Vision pattern)",
-   "stars": 0,
-   "language": "HTML",
-   "private": false,
-   "homepage": "https://kody-w.github.io/gameboi-vision/",
-   "new": false,
-   "human": [
-    {
-     "sha": "25b9352",
-     "subject": "gameboi content: 1 publication(s) from pokemon",
-     "url": "https://github.com/kody-w/gameboi-vision/commit/25b9352aa98c5053b15bdceb75ce5aea606bda11",
-     "at": "2026-12-05T18:54:25Z",
-     "by": "kody-w"
-    }
-   ],
-   "fleet": [],
-   "fleet_count": 0,
-   "human_count": 1
   },
   {
    "repo": "kody-w.github.io",
@@ -229,6 +271,36 @@
      "subject": "nightly home pointers 2026-12-05",
      "url": "https://github.com/kody-w/kody-w.github.io/commit/6ebea11e352535865cc7e4174215bb7a4b5b213d",
      "at": "2026-12-05T08:17:46Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "1738eab",
+     "subject": "Refresh public works and twin release",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/1738eab8bef84fde2478b9ce215174bfe8c83057",
+     "at": "2026-12-05T21:57:24Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 1
+  },
+  {
+   "repo": "gameboi-vision",
+   "url": "https://github.com/kody-w/gameboi-vision",
+   "description": "Unedited AI playthroughs paired with the button log that proves them (RAPP Vision pattern)",
+   "stars": 0,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/gameboi-vision/",
+   "new": false,
+   "human": [
+    {
+     "sha": "0941491",
+     "subject": "gameboi content: 1 publication(s) from pokemon",
+     "url": "https://github.com/kody-w/gameboi-vision/commit/094149101d47d4c46edc6abcd9a2fe80ec325976",
+     "at": "2026-12-05T21:50:49Z",
      "by": "kody-w"
     }
    ],
@@ -534,6 +606,28 @@
    "human_count": 0
   },
   {
+   "repo": "kody2day",
+   "url": "https://github.com/kody-w/kody2day",
+   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody2day/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "aa0f669",
+     "subject": "kody2day 2026-12-05: 17 repos touched \u00b7 5 commits by Kody \u00b7 45 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
+     "url": "https://github.com/kody-w/kody2day/commit/aa0f6691f3283a8ae4655d0e5d2ff1e2dda709e6",
+     "at": "2026-12-05T21:50:37Z",
+     "by": "kody2day"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
    "repo": "mars-chain-node",
    "url": "https://github.com/kody-w/mars-chain-node",
    "description": "\ud83d\udd17 MARS Chain Node \u2014 Decentralized verification for the MARS virtual token economy. Fork to run your own node.",
@@ -611,10 +705,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "0fafb75",
+     "sha": "fcf87ba",
      "subject": "chore: harvest kody-w repos snapshot",
-     "url": "https://github.com/kody-w/static-library/commit/0fafb759d6930ddef70bf30af2b72917ad270ef9",
-     "at": "2026-12-05T17:07:24Z",
+     "url": "https://github.com/kody-w/static-library/commit/fcf87baf64242aaf50f4a0236a5cea4fb4f4077f",
+     "at": "2026-12-05T23:12:18Z",
      "by": "github-actions[bot]"
     }
    ],
