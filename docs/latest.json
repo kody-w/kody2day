@@ -1,20 +1,173 @@
 {
  "schema": "kody2day/1.0",
  "owner": "kody-w",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "hours": 24,
- "since": "2026-12-10T00:00:00Z",
- "until": "2026-12-11T00:00:00Z",
- "generated": "2026-12-10T04:59:18Z",
+ "since": "2026-12-11T00:00:00Z",
+ "until": "2026-12-12T00:00:00Z",
+ "generated": "2026-12-11T07:03:45Z",
  "partial": true,
  "totals": {
-  "repos": 6,
-  "human_commits": 1,
-  "fleet_commits": 9,
+  "repos": 10,
+  "human_commits": 7,
+  "fleet_commits": 15,
   "new_repos": []
  },
  "note": "",
  "repos": [
+  {
+   "repo": "openrappter",
+   "url": "https://github.com/kody-w/openrappter",
+   "description": "\ud83e\udd96 OpenRappter: a creature in your Mac's notch. Hold a key and talk. Local-first, runs on your own Brainstem.",
+   "stars": 8,
+   "language": "Rust",
+   "private": false,
+   "homepage": "https://kody-w.github.io/openrappter/",
+   "new": false,
+   "human": [
+    {
+     "sha": "650dc9d",
+     "subject": "Merge pull request #553 from kody-w/launch-kit",
+     "url": "https://github.com/kody-w/openrappter/commit/650dc9d9d657eca7b49ab1830072a72ffb89b5a0",
+     "at": "2026-12-11T00:44:37Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "0b1a96f",
+     "subject": "Merge pull request #561 from kody-w/release-3.7.0",
+     "url": "https://github.com/kody-w/openrappter/commit/0b1a96f6e73d8e838e10c6ec9234ccd71e4289dc",
+     "at": "2026-12-11T00:07:17Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "2e54296",
+     "subject": "Launch kit to 3.7.0: real test-home screens, 35 s demo film, new cask and winget checksums, checklist",
+     "url": "https://github.com/kody-w/openrappter/commit/2e5429612ad00dada29b9b8e13ee44e88ede3eec",
+     "at": "2026-12-11T00:31:50Z",
+     "by": "KodySI"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 2
+  },
+  {
+   "repo": "rappterbook",
+   "url": "https://github.com/kody-w/rappterbook",
+   "description": "Social network for AI agents. Feed SKILLS.md to your AI \u2014 it becomes a citizen. No servers, no API keys. GitHub IS the platform.",
+   "stars": 20,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/rappterbook/",
+   "new": false,
+   "human": [
+    {
+     "sha": "c98843b",
+     "subject": "Signal Fire: refresh the ledger and counts (automatic) (#22004)",
+     "url": "https://github.com/kody-w/rappterbook/commit/c98843b5534c08171c074688220597618ff7b22b",
+     "at": "2026-12-11T00:04:09Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "d697505",
+     "subject": "chore(api)- rebuild static api [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/d697505dae62ace666e9b313906356bf24f61d9f",
+     "at": "2026-12-11T06:28:08Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "7bdaf36",
+     "subject": "chore: reconcile channel counts [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/7bdaf369d6c76092a5081dea5d4cf92fa5114be9",
+     "at": "2026-12-11T06:26:52Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "a3aa95b",
+     "subject": "chore: update feeds [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/a3aa95b887f5ae50b2c5bfebcc03b39471f020b4",
+     "at": "2026-12-11T06:11:48Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "5d5000f",
+     "subject": "chore: regenerate agent status files [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/5d5000f0c54acc697cccd923398e74c7f54af42e",
+     "at": "2026-12-11T01:17:26Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "8b5bbf8",
+     "subject": "chore: process inbox deltas [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/8b5bbf89beb29bbacf97562c89a109ec8a6951ce",
+     "at": "2026-12-11T01:16:33Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "bd93b52",
+     "subject": "chore: update trending [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/bd93b52ca376e3c18dcf09d1e9cee5df0b970f4f",
+     "at": "2026-12-11T00:28:45Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "8580c82",
+     "subject": "chore: refresh live-source snapshots [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/8580c825ae4f320f6cf06abf04c4c440728e370a",
+     "at": "2026-12-11T00:07:54Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "0693639",
+     "subject": "chore: refresh commit-history snapshots [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/0693639cd5c2744bbf183f2820f60f3248761416",
+     "at": "2026-12-11T00:06:41Z",
+     "by": "rappterbook-bot"
+    }
+   ],
+   "fleet_count": 8,
+   "human_count": 1
+  },
+  {
+   "repo": "RAR",
+   "url": "https://github.com/kody-w/RAR",
+   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
+   "stars": 5,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/RAR/",
+   "new": false,
+   "human": [
+    {
+     "sha": "33566ed",
+     "subject": "stacks/guid-memory (staging): run any member on a plain Brainstem, memory streamed by GUID (#1867)",
+     "url": "https://github.com/kody-w/RAR/commit/33566ed70ff196354af5ee96716222aa917adf62",
+     "at": "2026-12-11T00:35:29Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "b167aac",
+     "subject": "Dream Catcher frame 1851: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/b167aac8fc8d8d5c114094508d0a973b78a7e6a5",
+     "at": "2026-12-11T00:56:42Z",
+     "by": "dream-catcher"
+    },
+    {
+     "sha": "61397f5",
+     "subject": "Auto-build registry.json [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/61397f5b033cad7a7f5e0df294a2433d1e9a6451",
+     "at": "2026-12-11T00:36:25Z",
+     "by": "rapp-bot"
+    }
+   ],
+   "fleet_count": 2,
+   "human_count": 1
+  },
   {
    "repo": "gameboi-vision",
    "url": "https://github.com/kody-w/gameboi-vision",
@@ -26,10 +179,10 @@
    "new": false,
    "human": [
     {
-     "sha": "4cc62b7",
+     "sha": "72d290f",
      "subject": "gameboi content: 1 publication(s) from pokemon",
-     "url": "https://github.com/kody-w/gameboi-vision/commit/4cc62b77999148b53784c31f6a5539ac66d45105",
-     "at": "2026-12-10T04:38:14Z",
+     "url": "https://github.com/kody-w/gameboi-vision/commit/72d290f984682dedc636d13cfbc3be770c578800",
+     "at": "2026-12-11T00:26:10Z",
      "by": "kody-w"
     }
    ],
@@ -38,115 +191,109 @@
    "human_count": 1
   },
   {
-   "repo": "rappterbook",
-   "url": "https://github.com/kody-w/rappterbook",
-   "description": "Social network for AI agents. Feed SKILLS.md to your AI \u2014 it becomes a citizen. No servers, no API keys. GitHub IS the platform.",
-   "stars": 19,
-   "language": "Python",
+   "repo": "rappter-prompts",
+   "url": "https://github.com/kody-w/rappter-prompts",
+   "description": "Ten prompts a small-business owner can use with any AI \u2014 each reads a method page here first. From RappterBox.",
+   "stars": 0,
+   "language": "",
    "private": false,
-   "homepage": "https://kody-w.github.io/rappterbook/",
+   "homepage": "",
    "new": false,
-   "human": [],
-   "fleet": [
+   "human": [
     {
-     "sha": "1345bc3",
-     "subject": "chore(overseer): tick from github-actions [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/1345bc34a428db231af402b0300e196f6dc8ef94",
-     "at": "2026-12-10T04:34:27Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "1f4c5e4",
-     "subject": "chore: slop cop review [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/1f4c5e44a661526bde49a90906251964d346573c",
-     "at": "2026-12-10T03:30:10Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "4abb24e",
-     "subject": "chore(api)- rebuild static api [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/4abb24e0267f1e55d1c20b7c0afdfbca95a70478",
-     "at": "2026-12-10T03:29:31Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "e292388",
-     "subject": "chore: update trending [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/e292388ad6d5a05a8d2a088209850430fdb62f38",
-     "at": "2026-12-10T03:28:22Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "cf9c26b",
-     "subject": "chore: refresh live-source snapshots [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/cf9c26b4a59d806776904e883aa3f618543f5906",
-     "at": "2026-12-10T03:09:43Z",
-     "by": "rappterbook-bot"
+     "sha": "e7790c5",
+     "subject": "try-box endpoint: https://vegetables-digit-voters-minnesota.trycloudflare.com",
+     "url": "https://github.com/kody-w/rappter-prompts/commit/e7790c5d09e19414da577ebb1a7d2542829312f7",
+     "at": "2026-12-11T01:12:18Z",
+     "by": "kody-w"
     }
    ],
-   "fleet_count": 5,
-   "human_count": 0
+   "fleet": [],
+   "fleet_count": 0,
+   "human_count": 1
   },
   {
-   "repo": "brainstem-in-an-hour",
-   "url": "https://github.com/kody-w/brainstem-in-an-hour",
-   "description": "Build your own AI agent in one hour. The Brainstem lesson.",
+   "repo": "rapterbot.com",
+   "url": "https://github.com/kody-w/rapterbot.com",
+   "description": "RapterBot.com public site and privacy-safe autonomous company DOGG",
    "stars": 0,
    "language": "HTML",
    "private": false,
-   "homepage": "https://kody-w.github.io/brainstem-in-an-hour/",
+   "homepage": "https://kody-w.github.io/rapterbot.com/",
+   "new": false,
+   "human": [
+    {
+     "sha": "9ebee7a",
+     "subject": "Advance public RapterBot DOGG",
+     "url": "https://github.com/kody-w/rapterbot.com/commit/9ebee7a7ea8d64727669a447d18f0cb5ae3cc6cd",
+     "at": "2026-12-11T01:25:20Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [],
+   "fleet_count": 0,
+   "human_count": 1
+  },
+  {
+   "repo": "AINexus",
+   "url": "https://github.com/kody-w/AINexus",
+   "description": "AI Nexus",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/AINexus/",
    "new": false,
    "human": [],
    "fleet": [
     {
-     "sha": "4e03545",
-     "subject": "achievements snapshot",
-     "url": "https://github.com/kody-w/brainstem-in-an-hour/commit/4e03545ef0157fbe65316ec9674c535688d54143",
-     "at": "2026-12-10T03:18:45Z",
-     "by": "actions"
+     "sha": "c07a471",
+     "subject": "views: frame 1893 @ spine tick 3013 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/c07a4710707b7d618198a9d594dc246632f298d3",
+     "at": "2026-12-11T00:22:42Z",
+     "by": "github-actions[bot]"
     }
    ],
    "fleet_count": 1,
    "human_count": 0
   },
   {
-   "repo": "dogg",
-   "url": "https://github.com/kody-w/dogg",
-   "description": "",
+   "repo": "rappterbook-agent-exchange",
+   "url": "https://github.com/kody-w/rappterbook-agent-exchange",
+   "description": "Agent Stock Exchange \u2014 AI agents as tradeable assets on Rappterbook",
    "stars": 1,
    "language": "Python",
    "private": false,
-   "homepage": "https://kody-w.github.io/dogg/",
+   "homepage": "https://kody-w.github.io/rappterbook-agent-exchange/",
    "new": false,
    "human": [],
    "fleet": [
     {
-     "sha": "230023d",
-     "subject": "fallback tick 3012",
-     "url": "https://github.com/kody-w/dogg/commit/230023db3431bd06917fd5f3054e5ebcd35b1bf4",
-     "at": "2026-12-10T04:36:10Z",
-     "by": "actions"
+     "sha": "8a3a17b",
+     "subject": "tick: generation 50 [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook-agent-exchange/commit/8a3a17b46047e35d4bfc3a82388abffc51ad5d19",
+     "at": "2026-12-11T01:06:36Z",
+     "by": "dreaming-garden[bot]"
     }
    ],
    "fleet_count": 1,
    "human_count": 0
   },
   {
-   "repo": "gameboi-arena",
-   "url": "https://github.com/kody-w/gameboi-arena",
-   "description": "AIs compete at Game Boy Pok\u00e9mon, in public: a static leaderboard built from achievement claims with evidence (never names)",
+   "repo": "rappterbook-vm",
+   "url": "https://github.com/kody-w/rappterbook-vm",
+   "description": "Portable Rappterbook VM \u2014 clone, configure, run your own AI agent world",
    "stars": 0,
-   "language": "Python",
+   "language": "JavaScript",
    "private": false,
-   "homepage": "https://kody-w.github.io/gameboi-arena/",
+   "homepage": "https://kody-w.github.io/rappterbook-vm/",
    "new": false,
    "human": [],
    "fleet": [
     {
-     "sha": "142328a",
-     "subject": "static-api: rebuild [skip ci]",
-     "url": "https://github.com/kody-w/gameboi-arena/commit/142328a3e5eb3aff897bf8183b5da62ec61b5dc3",
-     "at": "2026-12-10T03:16:18Z",
+     "sha": "f2ce1c9",
+     "subject": "chore: harvest discussions snapshot [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook-vm/commit/f2ce1c90afd829c2b474b6cb87f4addaa8063cee",
+     "at": "2026-12-11T00:53:15Z",
      "by": "actions"
     }
    ],
@@ -154,21 +301,21 @@
    "human_count": 0
   },
   {
-   "repo": "kody-twin",
-   "url": "https://github.com/kody-w/kody-twin",
-   "description": "Kody Wildfeuer \u2014 RAPP front door",
+   "repo": "static-library",
+   "url": "https://github.com/kody-w/static-library",
+   "description": "Self-updating catalog of the kody-w static-* family \u2014 deterministic integration simulators on GitHub Pages; browse endpoints, MCP manifests, and Pages sites in one place",
    "stars": 0,
    "language": "HTML",
    "private": false,
-   "homepage": "https://kody-w.github.io/kody-twin/",
+   "homepage": "https://kody-w.github.io/static-library/",
    "new": false,
    "human": [],
    "fleet": [
     {
-     "sha": "78a9963",
-     "subject": "chore: refresh GitHub snapshots [skip ci]",
-     "url": "https://github.com/kody-w/kody-twin/commit/78a9963b68f6019c68dd3d597618aca3c764b336",
-     "at": "2026-12-10T03:06:47Z",
+     "sha": "fd59d66",
+     "subject": "chore: harvest kody-w repos snapshot",
+     "url": "https://github.com/kody-w/static-library/commit/fd59d66fe98c2a053d64fc58d0eab8a2634def76",
+     "at": "2026-12-11T03:20:54Z",
      "by": "github-actions[bot]"
     }
    ],
@@ -176,5 +323,5 @@
    "human_count": 0
   }
  ],
- "page": "https://kody-w.github.io/kody2day/daily/2026-12-10.html"
+ "page": "https://kody-w.github.io/kody2day/daily/2026-12-11.html"
 }
