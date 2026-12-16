@@ -5,16 +5,1768 @@
  "hours": 24,
  "since": "2026-12-15T00:00:00Z",
  "until": "2026-12-16T00:00:00Z",
- "generated": "2026-12-15T11:20:00Z",
- "partial": true,
+ "generated": "2026-12-16T06:56:26Z",
+ "partial": false,
  "totals": {
-  "repos": 10,
-  "human_commits": 13,
-  "fleet_commits": 21,
+  "repos": 17,
+  "human_commits": 255,
+  "fleet_commits": 46,
   "new_repos": []
  },
  "note": "",
  "repos": [
+  {
+   "repo": "localFirstTools",
+   "url": "https://github.com/kody-w/localFirstTools",
+   "description": "localFirstTools",
+   "stars": 5,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/localFirstTools/",
+   "new": false,
+   "human": [
+    {
+     "sha": "629cb4d",
+     "subject": "Launch LocalFirstOS with console-driven windows, live maze solving and portable HTML export",
+     "url": "https://github.com/kody-w/localFirstTools/commit/629cb4df07f1998703b8e64a9f3740eada5976eb",
+     "at": "2026-12-15T13:45:17Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "d7af41a",
+     "subject": "Publish the unified gallery and After Hours Arcade on GitHub Pages",
+     "url": "https://github.com/kody-w/localFirstTools/commit/d7af41ad1e434e14b6f7c379a927b808dedc38b3",
+     "at": "2026-12-15T13:37:09Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a1b60b4",
+     "subject": "Review individual Pulse Relay launches from the results screen",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a1b60b4ce365bdcb45a20497704aefb55754c651",
+     "at": "2026-12-15T11:56:45Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ff24821",
+     "subject": "Launch Pulse Relay directly from After Hours Arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ff24821b8b385e4d29153747e4d5ece9c1e34e90",
+     "at": "2026-12-15T11:54:04Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "8bbaeb1",
+     "subject": "Preserve short jump taps in Apex across frame rates",
+     "url": "https://github.com/kody-w/localFirstTools/commit/8bbaeb15418ba4a76cbedd9ef7380ce8fffa0a10",
+     "at": "2026-12-15T11:49:01Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "657c6e1",
+     "subject": "Load a tray of playable PNGs and deduplicate destinations locally",
+     "url": "https://github.com/kody-w/localFirstTools/commit/657c6e1bf58ee3d756a4ee05325a199aa6698140",
+     "at": "2026-12-15T11:48:06Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "606e1bc",
+     "subject": "Add the ten-second Apex loop to the playable starter shelf",
+     "url": "https://github.com/kody-w/localFirstTools/commit/606e1bca9737ef719f33060db5fa9f8d7c63d3eb",
+     "at": "2026-12-15T11:45:31Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "23a47f7",
+     "subject": "Route Apex chase cards through the arcade image reader",
+     "url": "https://github.com/kody-w/localFirstTools/commit/23a47f757abc2a049029db7bf76bea5b4fd3dc81",
+     "at": "2026-12-15T11:42:37Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6053534",
+     "subject": "Point the survey dish at the active field scout",
+     "url": "https://github.com/kody-w/localFirstTools/commit/605353489ea3bc1b560817794819ec279e712043",
+     "at": "2026-12-15T11:39:24Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b8188e4",
+     "subject": "Upgrade the rotating landing dish in Universe Explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b8188e48c6ab80c200e32701f68b767c55b9a74a",
+     "at": "2026-12-15T11:37:30Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "db24bb0",
+     "subject": "Pin and compare eclipse observation sites in Solar Builder",
+     "url": "https://github.com/kody-w/localFirstTools/commit/db24bb0da4addbda15676e7c00237aa7ff768749",
+     "at": "2026-12-15T11:35:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "cba1991",
+     "subject": "Animate the totality footprint in Solar Builder",
+     "url": "https://github.com/kody-w/localFirstTools/commit/cba19918a6b9ec196680ccc747cc5aac7b6cf618",
+     "at": "2026-12-15T11:35:09Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "3ab4104",
+     "subject": "Add live pilot guidance to Cloud Run",
+     "url": "https://github.com/kody-w/localFirstTools/commit/3ab41046bdfbc7340817deee74f392852e7e111c",
+     "at": "2026-12-15T11:34:13Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "2134fd7",
+     "subject": "Offer distance-ranked routes in the Skyport flight planner",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2134fd73694aea1d45e662af8eb2ebf1433c28fd",
+     "at": "2026-12-15T11:33:13Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "0380a39",
+     "subject": "Bundle four playable starter images in the After Hours Arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/0380a399caf4f97d2f0671e3cc1e7be596779be0",
+     "at": "2026-12-15T11:32:27Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9cce8a1",
+     "subject": "Open four playable PNG formats across five games from After Hours Arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9cce8a1df0a3bc7e4b892d5f51f92bc3b8c79267",
+     "at": "2026-12-15T11:29:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9b791d4",
+     "subject": "Race Mayhem friends from original PNG finish cards",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9b791d41d24a2fa5b1aa5334dd6db53915dc4578",
+     "at": "2026-12-15T11:24:40Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7afa961",
+     "subject": "Practice earlier collisions as well as the final Mayhem crash",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7afa9611ec77aff3269a2e32ee8f3dbb9c03804c",
+     "at": "2026-12-15T11:23:33Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "d6b2a79",
+     "subject": "Compare alternative Mayhem runs and their hazards side by side",
+     "url": "https://github.com/kody-w/localFirstTools/commit/d6b2a79026e73d8dfa2f5ee5b92a4905f455c5a8",
+     "at": "2026-12-15T11:22:37Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "1b6003a",
+     "subject": "Race alternate Mayhem finishes without replacing official records",
+     "url": "https://github.com/kody-w/localFirstTools/commit/1b6003a6eebdb0e50777bf25fb6f4931dcb25576",
+     "at": "2026-12-15T11:21:17Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "1bf17a9",
+     "subject": "Allow switching between Mayhem sector practice and crash rewind",
+     "url": "https://github.com/kody-w/localFirstTools/commit/1bf17a90d9e2554b50dce66aadf846d8bb55dce5",
+     "at": "2026-12-15T11:20:12Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a247b10",
+     "subject": "Bring five distinct island biomes to Cloud Run and its flight planner",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a247b10fefded18416f48f9b44da29f9c721b231",
+     "at": "2026-12-15T11:19:25Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "80c1d3c",
+     "subject": "Connect Cloud Run results directly to Arena Lab",
+     "url": "https://github.com/kody-w/localFirstTools/commit/80c1d3cc00a2c8c34eeb1b085e04ebea676c0e68",
+     "at": "2026-12-15T11:18:21Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "942d445",
+     "subject": "Use recorded Skyport timing for Apex sectors",
+     "url": "https://github.com/kody-w/localFirstTools/commit/942d445c3605c43431ba294000b3566ba8c74b1e",
+     "at": "2026-12-15T11:16:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c931e03",
+     "subject": "Let one illustrated race card play in both Sky Realms and Apex",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c931e036e426e7e52d53a4849ac1ca7e9f6c4cad",
+     "at": "2026-12-15T11:15:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "bbb5fae",
+     "subject": "Race Sky Realms rivals directly from original route cards",
+     "url": "https://github.com/kody-w/localFirstTools/commit/bbb5fae1021166ae331f55a038b3c71e596208a0",
+     "at": "2026-12-15T11:13:08Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "df3a150",
+     "subject": "Display the actual Skyport archipelago under planned routes",
+     "url": "https://github.com/kody-w/localFirstTools/commit/df3a1504afe1e75c25501b777d82e8a5ef5993bd",
+     "at": "2026-12-15T11:12:02Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b7fd77a",
+     "subject": "Open all 120 island routes from the Sky Realms planner",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b7fd77a7f04cb6238b6a360a260921b6fc4fac75",
+     "at": "2026-12-15T11:10:57Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c1a2b79",
+     "subject": "Add selectable Cloud Run opponents to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c1a2b799193af3443648802280d248e0d84c0f04",
+     "at": "2026-12-15T11:09:45Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "acf22c3",
+     "subject": "Launch Daily Cloud Run as the fourth arcade challenge",
+     "url": "https://github.com/kody-w/localFirstTools/commit/acf22c3bc227cef5fbe190bf2a4a80722f6083da",
+     "at": "2026-12-15T11:08:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "2f14a95",
+     "subject": "Show original and practice tracking side by side in Apex",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2f14a955f108f30fef7fae02c093818e1c045912",
+     "at": "2026-12-15T11:05:23Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6064cee",
+     "subject": "Add targeted gap drills to Apex trials",
+     "url": "https://github.com/kody-w/localFirstTools/commit/6064cee00c32117f544c8fb29821b970210a6d83",
+     "at": "2026-12-15T11:03:49Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "08502f5",
+     "subject": "Bring interactive shadow chasing to Solar Builder",
+     "url": "https://github.com/kody-w/localFirstTools/commit/08502f5d3d915bd0be7a08e180af9b2679d200fe",
+     "at": "2026-12-15T11:01:59Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "339a780",
+     "subject": "Make Solar Builder eclipse postcards playable",
+     "url": "https://github.com/kody-w/localFirstTools/commit/339a780dfc6026b20cc063201dc932b4d3b5be12",
+     "at": "2026-12-15T11:01:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "74e53ed",
+     "subject": "Enable surface expedition films in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/74e53edeb1c04c108724590cff62d49851b6442d",
+     "at": "2026-12-15T10:59:53Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c88b9cd",
+     "subject": "Add the field scout to playable survey walks",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c88b9cd0a60f061dfd5cd16c559b336f40307261",
+     "at": "2026-12-15T10:55:45Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "fbb91ee",
+     "subject": "Bring detailed terrain materials to playable expeditions",
+     "url": "https://github.com/kody-w/localFirstTools/commit/fbb91ee46e09001e39ff69eff178b93cd01a8e2f",
+     "at": "2026-12-15T10:53:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "664ae35",
+     "subject": "Return to the photographed viewpoint in Universe Explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/664ae3554b9cd491c00ddf92a160499c1f15d931",
+     "at": "2026-12-15T10:51:49Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a92f4e6",
+     "subject": "Reopen an expedition from the original PNG in Universe Explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a92f4e63edabb55501f8a7cc1d3bc2d403acaa93",
+     "at": "2026-12-15T10:49:50Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "f4f688a",
+     "subject": "Follow planetary expeditions in first or third person",
+     "url": "https://github.com/kody-w/localFirstTools/commit/f4f688ac2009484d5c45f64eb5bcd2d4a9fc3cf5",
+     "at": "2026-12-15T10:47:39Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "48a281c",
+     "subject": "Add guided planetary expeditions to Universe Explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/48a281ced5903b5a7df8c513c7c3fcf1b75b3aef",
+     "at": "2026-12-15T10:45:07Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "677d37b",
+     "subject": "Record and share up to ten seconds of Apex trial footage",
+     "url": "https://github.com/kody-w/localFirstTools/commit/677d37b105d786d472e4dfcb875f8ed584dd8461",
+     "at": "2026-12-15T10:41:54Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "8dbbb2f",
+     "subject": "Add split-camera race analysis to Apex",
+     "url": "https://github.com/kody-w/localFirstTools/commit/8dbbb2f4aceaf9cee7594c03dd00716e230b6451",
+     "at": "2026-12-15T10:39:23Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "32edfdd",
+     "subject": "Add three-runner 3D review to Apex results",
+     "url": "https://github.com/kody-w/localFirstTools/commit/32edfdddd69f127b6d337837e83e9593061a3ef2",
+     "at": "2026-12-15T10:37:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "87d0863",
+     "subject": "Turn Apex replay loops into playable trials",
+     "url": "https://github.com/kody-w/localFirstTools/commit/87d08636ef803da3de1156a65f5cf2cdb8dbcdd6",
+     "at": "2026-12-15T10:35:07Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "67cc45a",
+     "subject": "Add interactive contact timelines to Apex run comparisons",
+     "url": "https://github.com/kody-w/localFirstTools/commit/67cc45ad17d70df97718e3a654292eb75af780c4",
+     "at": "2026-12-15T10:33:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "0929349",
+     "subject": "Jump to route comparison highlights in Arena Lab",
+     "url": "https://github.com/kody-w/localFirstTools/commit/092934911c2ffc6e15a008d250988aac40151f22",
+     "at": "2026-12-15T10:32:24Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "fd0f340",
+     "subject": "Frame both Apex comparison runners in the 3D editor",
+     "url": "https://github.com/kody-w/localFirstTools/commit/fd0f3401b6e1f7dccd95b96a1184199cbe114ce9",
+     "at": "2026-12-15T10:30:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "cf04337",
+     "subject": "Carry glider trails into Cloud Run clips and highlight reels",
+     "url": "https://github.com/kody-w/localFirstTools/commit/cf04337711010a5f873218f5cccc8586cf7f8fce",
+     "at": "2026-12-15T10:29:29Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "efeb3b8",
+     "subject": "Show upcoming turns on 3D Skyport gate displays",
+     "url": "https://github.com/kody-w/localFirstTools/commit/efeb3b853e9cbc954651f792d369ccb61af2de87",
+     "at": "2026-12-15T10:26:32Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7b5ec58",
+     "subject": "Practice every gate from a single Skyport or Cloud Run recording",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7b5ec58e6a3c296238f8246c466c486cd0b72f50",
+     "at": "2026-12-15T10:25:23Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b9c15df",
+     "subject": "Let Skyport racers retry individual turns without replacing their laps",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b9c15df113283550eacecb27e93c044547b8c192",
+     "at": "2026-12-15T10:24:33Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ee18661",
+     "subject": "Add adaptive highlight reels and selectable gate cameras to Skyport",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ee186617b2601d397b14535823340ad5a4aca115",
+     "at": "2026-12-15T10:22:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "4626fbe",
+     "subject": "Bring 3D lap replay and recording to Skyport and Apex circuits",
+     "url": "https://github.com/kody-w/localFirstTools/commit/4626fbee65ac10a427489350bf1903cb774b28c7",
+     "at": "2026-12-15T10:21:05Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "1cfb5ea",
+     "subject": "Explore eclipse duration across the moon in Solar Builder",
+     "url": "https://github.com/kody-w/localFirstTools/commit/1cfb5eaeeb49fceaca02fc1242da42e150dabc06",
+     "at": "2026-12-15T10:18:46Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "3098efe",
+     "subject": "Add moon-wide totality search to Solar Builder",
+     "url": "https://github.com/kody-w/localFirstTools/commit/3098efe501088ffc20aa31a712398d5141f1124a",
+     "at": "2026-12-15T10:17:40Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "f64d4b5",
+     "subject": "Race your past self in Mayhem sector drills",
+     "url": "https://github.com/kody-w/localFirstTools/commit/f64d4b5bcd69b5026a944771d34b26e177f8948e",
+     "at": "2026-12-15T10:16:08Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6df4b16",
+     "subject": "Let arcade players rewind and drive out of Mayhem crashes",
+     "url": "https://github.com/kody-w/localFirstTools/commit/6df4b1636dfeee4105077ca5e80d930cc9e29946",
+     "at": "2026-12-15T10:14:57Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "939d72b",
+     "subject": "Replay crashes in the Mayhem arcade sprint",
+     "url": "https://github.com/kody-w/localFirstTools/commit/939d72b75bbfc908313e10f7e5cb9b86e4eebb51",
+     "at": "2026-12-15T10:13:39Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "f59ae92",
+     "subject": "Carry recorded hazards in Mayhem ghost files",
+     "url": "https://github.com/kody-w/localFirstTools/commit/f59ae926ce397810de3207df105f49c680481c66",
+     "at": "2026-12-15T10:12:25Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "825f13a",
+     "subject": "Add side-by-side Mayhem replays to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/825f13a1e53c39dce7228bb955f2de9bff88536c",
+     "at": "2026-12-15T10:10:46Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "03d6c54",
+     "subject": "Add a follow camera to the 3D Apex editor",
+     "url": "https://github.com/kody-w/localFirstTools/commit/03d6c54c2ac1b4a5cacabaa0bf302103eca41e91",
+     "at": "2026-12-15T10:09:24Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "29abf38",
+     "subject": "Expose the Apex 3D deck editor in the playable arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/29abf38e030b3d29c00221fe23617eb7ad821c34",
+     "at": "2026-12-15T10:07:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "f908226",
+     "subject": "Add physical projector models to Apex custom decks",
+     "url": "https://github.com/kody-w/localFirstTools/commit/f908226a2ffbee2c4c04ee288845046c5d51d61e",
+     "at": "2026-12-15T10:04:56Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e433af7",
+     "subject": "Preview Apex checkpoint maps and recover editable layouts",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e433af7a88ea40e4e5f036c98d9a151bd8eb03d1",
+     "at": "2026-12-15T10:03:49Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a13ac60",
+     "subject": "Import and export Apex wave checkpoints from the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a13ac60908051473e3cb743458a0519d59c9fe05",
+     "at": "2026-12-15T10:02:22Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "cedfce7",
+     "subject": "Export automatic six-gate highlight reels in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/cedfce77127b78a06d88aeeefc70b8eee5bb0633",
+     "at": "2026-12-15T10:00:16Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "713cba0",
+     "subject": "Save Cloud Run highlights from the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/713cba0389314a26621dc463ef1c36f5e0a35cdc",
+     "at": "2026-12-15T09:58:01Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "20bb924",
+     "subject": "Add 3D flight replays to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/20bb924ebac60486f7795530116e7bff3838fed8",
+     "at": "2026-12-15T09:55:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e51eb65",
+     "subject": "Give Cloud Run islands working wind stations",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e51eb65d2dc0b1153347cb26f1b28fab570ec869",
+     "at": "2026-12-15T09:53:22Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "8caa0c9",
+     "subject": "Guide Cloud Run turns with a preview ring and airborne markers",
+     "url": "https://github.com/kody-w/localFirstTools/commit/8caa0c9c718d932143ff43016d03342d629b1a95",
+     "at": "2026-12-15T09:51:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "bfb563f",
+     "subject": "Show active and upcoming race lanes on the Skyport deck",
+     "url": "https://github.com/kody-w/localFirstTools/commit/bfb563fdc89683121176d3f4f46e55a2fa89202c",
+     "at": "2026-12-15T09:49:44Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "2f9a6aa",
+     "subject": "Make full Skyport race packs playable in Apex",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2f9a6aaa75abfc30068d468fcf03b0eb24d29fb0",
+     "at": "2026-12-15T09:48:40Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "77a1812",
+     "subject": "Race complete Twin Circuit ghost packs from the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/77a1812a395b5f5abe1b3cbc8a4188b5d491475a",
+     "at": "2026-12-15T09:45:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "09ce179",
+     "subject": "Carry Twin Circuit results and stage selection into the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/09ce179df0759bdedee598b8f5ba324817039587",
+     "at": "2026-12-15T09:44:34Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c31eeff",
+     "subject": "Launch Twin Circuit from the arcade in Apex and Sky Realms",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c31eeff943f08c060e8f452f99999d1cca26b785",
+     "at": "2026-12-15T09:42:45Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ee65abd",
+     "subject": "Credit relay completion before a same-frame exit",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ee65abdf0395a32039def35c25f28ce39f81a4f9",
+     "at": "2026-12-15T09:37:54Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "604d60d",
+     "subject": "Keep Apex jump trajectories and repeated boosts consistent across displays",
+     "url": "https://github.com/kody-w/localFirstTools/commit/604d60d084b08600f3fc294dba6ec4aff9170ae3",
+     "at": "2026-12-15T09:36:42Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "69bbe15",
+     "subject": "Install the illuminated Apex relay station",
+     "url": "https://github.com/kody-w/localFirstTools/commit/69bbe159c5c3f0146df29fe40b86609c192d6255",
+     "at": "2026-12-15T09:34:36Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e2409b4",
+     "subject": "Revisit a previous standard or practice wave from Apex Arena Lab",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e2409b4631963ccf172de5f4fa49ce92d47dfae7",
+     "at": "2026-12-15T09:32:16Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "458db66",
+     "subject": "Review prior best tracking alongside the runner and current course attempt",
+     "url": "https://github.com/kody-w/localFirstTools/commit/458db66d980bd336a21ef4c4253b5b3607d8b5e0",
+     "at": "2026-12-15T09:30:44Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "15699fe",
+     "subject": "Race personal best ghosts from the Apex course shelf",
+     "url": "https://github.com/kody-w/localFirstTools/commit/15699fe40deaa9c177a46746769a9a1cf79a9443",
+     "at": "2026-12-15T09:29:18Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "88c5f35",
+     "subject": "Light the trail to field stations and chosen destinations",
+     "url": "https://github.com/kody-w/localFirstTools/commit/88c5f354cac72c01fd010774cb2cb34b73ae01f2",
+     "at": "2026-12-15T09:26:08Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "0b03ce3",
+     "subject": "Navigate planetary expeditions by tapping the survey map",
+     "url": "https://github.com/kody-w/localFirstTools/commit/0b03ce3a10634897d67343736104138a4b2ee5fd",
+     "at": "2026-12-15T09:23:26Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "da8918e",
+     "subject": "Navigate an expedition on a cached 480-metre topographic map",
+     "url": "https://github.com/kody-w/localFirstTools/commit/da8918ee1551e6929070cf6a3526a8a75b14d923",
+     "at": "2026-12-15T09:18:27Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "4ec2cb8",
+     "subject": "Compare Mayhem racing lines one sector at a time",
+     "url": "https://github.com/kody-w/localFirstTools/commit/4ec2cb869d75c98201779816d717587c7ebb2fde",
+     "at": "2026-12-15T09:12:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6164741",
+     "subject": "Watch Daily Sprint ghosts side by side at quarter to quadruple speed",
+     "url": "https://github.com/kody-w/localFirstTools/commit/6164741985505fe14349d7f87026dd0d41e5357d",
+     "at": "2026-12-15T09:11:33Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9f0f249",
+     "subject": "Show the duration of a visible eclipse and its central phase",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9f0f249feb68def34bd572bf39ac02976d0f4d33",
+     "at": "2026-12-15T09:09:57Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e1d720e",
+     "subject": "Capture eclipse observations as standalone PNG postcards",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e1d720e1efda2007e878168a114098aaa3f11b93",
+     "at": "2026-12-15T09:08:51Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ba62fe7",
+     "subject": "Pick a viewing site directly from the eclipse atlas",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ba62fe726a454f4bb6f1e3adb6baabf32d1b1e38",
+     "at": "2026-12-15T09:07:50Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "4cd2a7f",
+     "subject": "Install illuminated timing arches on Skyport and imported Apex courses",
+     "url": "https://github.com/kody-w/localFirstTools/commit/4cd2a7f129c56ae5b2f70ce841e57c3d4f3d7916",
+     "at": "2026-12-15T09:07:04Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a025182",
+     "subject": "Bring turn previews and quick alignment to Skyport time trials",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a025182eaa45a70f2d09d12f436ff8aa9624776a",
+     "at": "2026-12-15T09:06:04Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9117f8b",
+     "subject": "Launch shared Skyport and Cloud Run races from a single ghost file",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9117f8b65aad2bd709f394d0ae00a8a2f3c49582",
+     "at": "2026-12-15T09:04:37Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "42a59ed",
+     "subject": "Complete the Apex to Skyport round trip with portable layout-bound ghosts",
+     "url": "https://github.com/kody-w/localFirstTools/commit/42a59ed620d806b5b33d42cb737d4c2237b74078",
+     "at": "2026-12-15T08:59:58Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "23af8b4",
+     "subject": "Run Arena Lab layouts in Skyport with independent session lap records",
+     "url": "https://github.com/kody-w/localFirstTools/commit/23af8b46d027b7f4bcd30b525e066be941258c3c",
+     "at": "2026-12-15T08:57:40Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e23e24a",
+     "subject": "Launch Apex favorites from visual course cards",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e23e24a53774c5bf4f38a09fe4db65b2ede16a29",
+     "at": "2026-12-15T08:55:15Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "0d5c811",
+     "subject": "Keep favorite Apex courses and personal bests in My courses",
+     "url": "https://github.com/kody-w/localFirstTools/commit/0d5c811a9622060404362dde5482f10c28eb78d0",
+     "at": "2026-12-15T08:54:02Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "5038d71",
+     "subject": "Practice each drawn turn as its own Apex sector",
+     "url": "https://github.com/kody-w/localFirstTools/commit/5038d714d2d3ddab5bebc2517dd2a7b414a59c5b",
+     "at": "2026-12-15T08:52:13Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b1e3342",
+     "subject": "Open compact course challenges in the Apex editor",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b1e3342cc59546cb3cf7acd398b73743484b5c07",
+     "at": "2026-12-15T08:49:54Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "01dbcdf",
+     "subject": "Make Apex custom courses playable directly from the deck editor",
+     "url": "https://github.com/kody-w/localFirstTools/commit/01dbcdff2eb35e389c14ac6d302248b24f44af0c",
+     "at": "2026-12-15T08:48:20Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b413a3d",
+     "subject": "Keep long movement replays responsive during scrubbing",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b413a3df8b6e2b4952ca3406cc49dff3c7064e49",
+     "at": "2026-12-15T08:45:23Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e7a1398",
+     "subject": "Scrub the Apex tracking timeline and isolate the longest gap",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e7a1398b859a3cec9a36b63c242814c2d8c45436",
+     "at": "2026-12-15T08:43:47Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "1c1bd9b",
+     "subject": "Review Apex trials in slow motion or loop a difficult turn",
+     "url": "https://github.com/kody-w/localFirstTools/commit/1c1bd9b0d05cc66069c8c7f851459dcfb5d676da",
+     "at": "2026-12-15T08:41:58Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "36abf26",
+     "subject": "Let touch and controller pilots hold boost through cooldown",
+     "url": "https://github.com/kody-w/localFirstTools/commit/36abf266dda3d54f103c9ca5294e203dcded2535",
+     "at": "2026-12-15T08:40:03Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b2bd609",
+     "subject": "Remove refresh-rate penalty on repeated Cloud Run boosts",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b2bd609d665b3529e7d6fbf138eff041440a85ec",
+     "at": "2026-12-15T08:38:40Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "4163a9c",
+     "subject": "Add ring alignment on keyboard, gamepad and touch and fix phone rotation",
+     "url": "https://github.com/kody-w/localFirstTools/commit/4163a9c307200744594625d37586070b43358072",
+     "at": "2026-12-15T08:37:40Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "68dc5dd",
+     "subject": "Fly through layered Skyport clouds and refresh the arcade flight capture",
+     "url": "https://github.com/kody-w/localFirstTools/commit/68dc5dddcd18a93befb417ccc6675a6ac9a4c56b",
+     "at": "2026-12-15T08:36:00Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "482f7ce",
+     "subject": "Light up Cloud Run checkpoints as each leg is completed",
+     "url": "https://github.com/kody-w/localFirstTools/commit/482f7ce18c1b4a0a6494012359d08dd4c0a1d6e8",
+     "at": "2026-12-15T08:34:41Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "5e121fe",
+     "subject": "Show the original flight line and live separation during Cloud Run retries",
+     "url": "https://github.com/kody-w/localFirstTools/commit/5e121fee4f58fb763cde7d61693917ba81e704f0",
+     "at": "2026-12-15T08:33:43Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "11180ea",
+     "subject": "Launch isolated single-leg retries from Cloud Run flight review",
+     "url": "https://github.com/kody-w/localFirstTools/commit/11180ea49cc9be85b754269e312ed425b33b07fe",
+     "at": "2026-12-15T08:32:58Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "dc23d74",
+     "subject": "Restore cave expeditions with discovered terrain and plotted routes",
+     "url": "https://github.com/kody-w/localFirstTools/commit/dc23d74c58553b9dc376dbac54df9905c55e634c",
+     "at": "2026-12-15T08:31:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c365d10",
+     "subject": "Give Daily Descent turn-by-turn cave guidance",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c365d108a8f0ab410aeba850d0fbd2b7603c3d54",
+     "at": "2026-12-15T08:30:43Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "52c4c65",
+     "subject": "Guide Daily Descent players to unexplored edges and revealed exits",
+     "url": "https://github.com/kody-w/localFirstTools/commit/52c4c65fd344ca646c7f76d33c75e5ce271863cb",
+     "at": "2026-12-15T08:29:20Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "156d33b",
+     "subject": "Group arcade destinations with each game and surface both eclipse views",
+     "url": "https://github.com/kody-w/localFirstTools/commit/156d33b5e6bfe8690f4695918197c1be21059a61",
+     "at": "2026-12-15T08:28:30Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "80b5bd8",
+     "subject": "Show partial and total eclipse regions in the lunar atlas",
+     "url": "https://github.com/kody-w/localFirstTools/commit/80b5bd86be29f11c568b00d68df38facdba0cf08",
+     "at": "2026-12-15T08:26:47Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "0c0c37b",
+     "subject": "Watch and save an eight-second eclipse in Solar Builder",
+     "url": "https://github.com/kody-w/localFirstTools/commit/0c0c37be97199375579193cbb482df14b6f60c99",
+     "at": "2026-12-15T08:25:00Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "d43edf6",
+     "subject": "Include moon eclipses in horizon scenes and recordings",
+     "url": "https://github.com/kody-w/localFirstTools/commit/d43edf61e83f75a97778345959253445e44076d2",
+     "at": "2026-12-15T08:21:37Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "666e4ed",
+     "subject": "Find eclipses on Solar Builder moons",
+     "url": "https://github.com/kody-w/localFirstTools/commit/666e4ed18d708224156746357c34244f6ed3bdb2",
+     "at": "2026-12-15T08:18:43Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a79a4d1",
+     "subject": "Add local sky paths to Solar Builder forecasts",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a79a4d194b170718a40b4c0cd9e27c67b96c4427",
+     "at": "2026-12-15T08:16:41Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "65289f1",
+     "subject": "Bring Red Rock scenery to offline Mayhem races",
+     "url": "https://github.com/kody-w/localFirstTools/commit/65289f127ca99f7fd6b754c0f4dc28058a92009e",
+     "at": "2026-12-15T08:14:51Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "4e64cd5",
+     "subject": "Use the new offline chassis throughout Mayhem",
+     "url": "https://github.com/kody-w/localFirstTools/commit/4e64cd5e34b3740a5d3d4e82d1d81c6221923036",
+     "at": "2026-12-15T08:13:37Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b4927ac",
+     "subject": "Refresh Mayhem track hazards for hosted and offline play",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b4927ac9ce636d542157e4ac678a76020e55d6e2",
+     "at": "2026-12-15T08:12:33Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b841a6c",
+     "subject": "Add distance-synchronized truck ghost review",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b841a6c15940980aa6703de4411a48f216306ef9",
+     "at": "2026-12-15T08:11:21Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9caeb06",
+     "subject": "Collect three UTC challenges in the arcade and honor hidden games",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9caeb06b24f6aee3a691f97d86f68861dcac656d",
+     "at": "2026-12-15T08:10:20Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "2d1a656",
+     "subject": "Bring the daily movement circuit to Apex Arena Lab",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2d1a656580ccef60b9934a8bc0167a2e68588726",
+     "at": "2026-12-15T08:08:33Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "3866cbc",
+     "subject": "Choose any Apex trial leg for review and practice",
+     "url": "https://github.com/kody-w/localFirstTools/commit/3866cbc907b5745e49a6805e529c215cbb1ba005",
+     "at": "2026-12-15T08:05:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "855cb14",
+     "subject": "Play back Sky Circuit and Cloud Run reviews from any gate",
+     "url": "https://github.com/kody-w/localFirstTools/commit/855cb1484b704a90958e7e094c1abdaf82cb6142",
+     "at": "2026-12-15T08:02:12Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "70eeac6",
+     "subject": "Bring race review to Sky Circuit and retain long ghosts",
+     "url": "https://github.com/kody-w/localFirstTools/commit/70eeac63e749c4478d2f83a10842da73d9734e5a",
+     "at": "2026-12-15T07:59:34Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "94dda56",
+     "subject": "Review Cloud Run flights side by side on a timed route map",
+     "url": "https://github.com/kody-w/localFirstTools/commit/94dda569ddfe03a895b0bd27afea439bdd824996",
+     "at": "2026-12-15T07:56:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9a96f44",
+     "subject": "Show Cloud Run boost and turn trails on folding wings",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9a96f44e203e63b734254bbfcecb2807a8b8a0e5",
+     "at": "2026-12-15T07:53:36Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "1d9fd5c",
+     "subject": "Add portable flight rivals to Cloud Run",
+     "url": "https://github.com/kody-w/localFirstTools/commit/1d9fd5cafc73d62ba8bbd1566e1a65afeaba680c",
+     "at": "2026-12-15T07:52:43Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ff24e0d",
+     "subject": "Show the terrain ahead on every planetary expedition leg",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ff24e0dba9bccd684a69052db0827e78219899ec",
+     "at": "2026-12-15T07:48:57Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "5943327",
+     "subject": "Reopen completed planetary surveys from the field journal",
+     "url": "https://github.com/kody-w/localFirstTools/commit/5943327ff19d6bc760af79e3e6d9a684ff28e074",
+     "at": "2026-12-15T07:44:46Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "35fe16e",
+     "subject": "Align expedition signals with the active field instrument",
+     "url": "https://github.com/kody-w/localFirstTools/commit/35fe16e11143025a96f878c0d9ba255dc24458cd",
+     "at": "2026-12-15T07:41:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "561a905",
+     "subject": "Add persistent field equipment and mapped beacons to planetary surveys",
+     "url": "https://github.com/kody-w/localFirstTools/commit/561a905b6bd6f8d0f31beb3827a0bcf37f48c8da",
+     "at": "2026-12-15T07:39:27Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "74b5cca",
+     "subject": "Walk a Model Lab suit on Pitaartau before keeping it",
+     "url": "https://github.com/kody-w/localFirstTools/commit/74b5cca007fccab853fd3c70eddbf8a06ba4bca2",
+     "at": "2026-12-15T07:35:22Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "8ad9577",
+     "subject": "Carry custom Model Lab suits into Universe Explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/8ad9577fa2d6d9a6c7e6171fb886c5911b0f878b",
+     "at": "2026-12-15T07:33:18Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "8f6118e",
+     "subject": "Mark each Mayhem sprint sector on the road",
+     "url": "https://github.com/kody-w/localFirstTools/commit/8f6118eb44b75fece0889d26171a62521a81f0d8",
+     "at": "2026-12-15T07:28:33Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "74c0eee",
+     "subject": "Equalize sprint courses across desktop and phone orientations",
+     "url": "https://github.com/kody-w/localFirstTools/commit/74c0eee8c21c75d85c760cb4a86efdd3d8097cfb",
+     "at": "2026-12-15T07:27:52Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e4c601a",
+     "subject": "Share playable Mayhem truck ghosts from the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e4c601acf969070451a826c8ed60f1ccf23b83c6",
+     "at": "2026-12-15T07:26:54Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "8892612",
+     "subject": "Race a recorded personal truck in daily Mayhem sprints",
+     "url": "https://github.com/kody-w/localFirstTools/commit/889261287891750b98b06a7a9470519795ca9516",
+     "at": "2026-12-15T07:26:01Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ff78764",
+     "subject": "Show live sprint leads on the Mayhem race HUD",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ff787647d8ccf626aa422b9cac87c071d95b3c44",
+     "at": "2026-12-15T07:25:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "d1cc08f",
+     "subject": "Save alien horizon time-lapses from Solar Builder",
+     "url": "https://github.com/kody-w/localFirstTools/commit/d1cc08f90ffb368a30608f9d4c83bb788d7602ed",
+     "at": "2026-12-15T07:24:19Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "f14fa5c",
+     "subject": "Play and share site daylight forecasts from the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/f14fa5c64a4ea4af38d9564549421a5570d92096",
+     "at": "2026-12-15T07:22:39Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6c4dbb5",
+     "subject": "Add a navigable planet and moon daylight chart to Solar Builder",
+     "url": "https://github.com/kody-w/localFirstTools/commit/6c4dbb53437b68a58db051b85ba60a74e43c50c6",
+     "at": "2026-12-15T07:21:17Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "379c4a6",
+     "subject": "Add focused turn practice to Apex trial results",
+     "url": "https://github.com/kody-w/localFirstTools/commit/379c4a6f55bbf4bd5df9dff700891ead5d993bc6",
+     "at": "2026-12-15T07:19:40Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7bb5a75",
+     "subject": "Make arcade trial attempts playable as portable ghosts",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7bb5a756e355d09b4e1958b091e4b6e2dae81894",
+     "at": "2026-12-15T07:17:00Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "2e3bde4",
+     "subject": "Race imported Apex and Sky Circuit ghosts without waves",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2e3bde419d079674b59d7a4d2e947516288cd292",
+     "at": "2026-12-15T07:14:56Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b07235b",
+     "subject": "Preview upcoming turns on imported Apex and Sky Circuit routes",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b07235baef27a463649215a3833e8b0536bd7966",
+     "at": "2026-12-15T07:12:44Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a262da1",
+     "subject": "Add airborne route guidance to Cloud Run",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a262da1238891449b5ca8b8213215b5438b62da6",
+     "at": "2026-12-15T07:10:46Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "330a41c",
+     "subject": "Bring folding glider wings and updated flight capture to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/330a41c7d558998fe1728dec908845a26c5150d5",
+     "at": "2026-12-15T07:08:11Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a294c45",
+     "subject": "Race the best flight in Cloud Run",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a294c453f47211aa5b77ea3c4dadf27ea5a54634",
+     "at": "2026-12-15T07:04:54Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "03a38c4",
+     "subject": "Bring precision flight records and sector analysis to Cloud Run",
+     "url": "https://github.com/kody-w/localFirstTools/commit/03a38c47b7f01dad1bcb327b6ad03806f3c99b0e",
+     "at": "2026-12-15T07:02:32Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e2f9038",
+     "subject": "Launch Cloud Run directly from After Hours Arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e2f903810d0364246391e7ee82e75572a89eb796",
+     "at": "2026-12-15T06:59:47Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "425e5c5",
+     "subject": "Refresh Sky Realms with forested cloud islands",
+     "url": "https://github.com/kody-w/localFirstTools/commit/425e5c533f26fbdd7551fa1621eb2c95434ebd46",
+     "at": "2026-12-15T06:54:32Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "3085242",
+     "subject": "Launch Sky Circuit best laps directly in Arena Lab",
+     "url": "https://github.com/kody-w/localFirstTools/commit/30852428d0345095f8ad96a9673b9bc0112bcbc3",
+     "at": "2026-12-15T06:51:47Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6cac939",
+     "subject": "Connect Sky Circuit replays to Apex ghost challenges",
+     "url": "https://github.com/kody-w/localFirstTools/commit/6cac93970635de0701e24e67889f350ae9725e6e",
+     "at": "2026-12-15T06:50:20Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7e90d71",
+     "subject": "Enable portable Sky Circuit rivals in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7e90d71d213260006a7aff20fed391840b238789",
+     "at": "2026-12-15T06:48:31Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "968d38c",
+     "subject": "Include Sky Circuit sector reports in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/968d38c3667cff3eb9312dfd98f416a12920b9e3",
+     "at": "2026-12-15T06:46:01Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "8548ed4",
+     "subject": "Bring frame-rate independent Sky Circuit timings to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/8548ed43b6f5d8f1bebfd31293810df26f3bc2a3",
+     "at": "2026-12-15T06:43:59Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ef97c15",
+     "subject": "Include dedicated Sky Circuit time trials in After Hours Arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ef97c156531c61fc83687a126a9e389d14e3d742",
+     "at": "2026-12-15T06:42:08Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "829a4b5",
+     "subject": "Launch the Pitaartau expedition directly and refresh live arcade previews",
+     "url": "https://github.com/kody-w/localFirstTools/commit/829a4b532de85921d87c261630768f88fb568d20",
+     "at": "2026-12-15T06:39:44Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c909fdc",
+     "subject": "Keep renderer allocations stable across arcade explorer trips",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c909fdc36d08254221c88da9383922997cc5bd9d",
+     "at": "2026-12-15T06:38:17Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a298e36",
+     "subject": "Bring slope-following traversal to the arcade explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a298e365ee0b76c738e77fc206e232ae0a98e04a",
+     "at": "2026-12-15T06:35:36Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b0362c4",
+     "subject": "Resume planetary expeditions from links and waypoint files",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b0362c4bd6f1e45412199c63502552bb1f009a57",
+     "at": "2026-12-15T06:33:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "8ea9877",
+     "subject": "Include downloadable terrain maps in the arcade explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/8ea9877509d39d077fb4313ac2befa4879922c2b",
+     "at": "2026-12-15T06:29:32Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "d97327c",
+     "subject": "Add planetary field expeditions to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/d97327cec12e3f4312937c664be79ee2083f40b5",
+     "at": "2026-12-15T06:26:44Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ed09d03",
+     "subject": "Add the planetary relay landmark to the arcade explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ed09d03ac16153f6e73bc6f77dada5597e3b319c",
+     "at": "2026-12-15T06:23:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "cf18678",
+     "subject": "Bring surface trail navigation to the arcade explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/cf18678a2be358fa84fe214c329a698a3bff0789",
+     "at": "2026-12-15T06:21:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "64e4548",
+     "subject": "Add interactive Neon Eight finish maps to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/64e4548ed25e5d0d1001c1370f2959e27103ba8c",
+     "at": "2026-12-15T06:19:45Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ce1b6f6",
+     "subject": "Include Neon Eight results and one-click retry in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ce1b6f64f3b5d496daa045fdfacfdb5d15b5ea7b",
+     "at": "2026-12-15T06:17:56Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "bd89a60",
+     "subject": "Include Neon Eight deck arrows and radar guidance",
+     "url": "https://github.com/kody-w/localFirstTools/commit/bd89a607f27a9c99026e42bf817acf7f70d59164",
+     "at": "2026-12-15T06:16:04Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "5159e4b",
+     "subject": "Feature Neon Eight directly in After Hours Arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/5159e4be7213c7b14a2f473c12824e624896e8a3",
+     "at": "2026-12-15T06:14:22Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6d7f07a",
+     "subject": "Show ghost chase accuracy and session best in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/6d7f07a6fe205d195efaaf9fee9a4a6bee64bcd0",
+     "at": "2026-12-15T06:12:50Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "22c5d0c",
+     "subject": "Enable guest route challenges in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/22c5d0c0bd54a1ae81e49d6c8ae9d193947d7274",
+     "at": "2026-12-15T06:11:43Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "46c952a",
+     "subject": "Bring the articulated Stormline pace runner to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/46c952ab57cdda3cbe81ec95c8631453e5e4412a",
+     "at": "2026-12-15T06:09:41Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "0a8002c",
+     "subject": "Bring synchronized Arena Lab replay comparison to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/0a8002c517e49ff9406d95c390f64e5c96609d56",
+     "at": "2026-12-15T06:08:29Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7bb8d64",
+     "subject": "Include portable Arena Lab replay clips in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7bb8d645f67d02c41cb94778dedc06f5308885d5",
+     "at": "2026-12-15T06:06:27Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b6c2374",
+     "subject": "Include route loops and speed readouts in the arcade editor",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b6c2374fbf6a7eeb22d0e6547e75a527b243fcad",
+     "at": "2026-12-15T06:04:36Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "0b276d2",
+     "subject": "Add variable-speed route playback to the arcade deck editor",
+     "url": "https://github.com/kody-w/localFirstTools/commit/0b276d2a2f1d433e26bd0611d7558f24b0d054a3",
+     "at": "2026-12-15T06:02:49Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "100bfb3",
+     "subject": "Correct terrain contact in the arcade universe",
+     "url": "https://github.com/kody-w/localFirstTools/commit/100bfb3501432c846fe51be283639c87e196d373",
+     "at": "2026-12-15T05:59:55Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b444a7a",
+     "subject": "Equip arcade explorers with a 32-part survey suit",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b444a7a31c71621b4f9f008a17c48482d7f691a5",
+     "at": "2026-12-15T05:57:43Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "081f174",
+     "subject": "Bring touch surface exploration to the arcade universe",
+     "url": "https://github.com/kody-w/localFirstTools/commit/081f1740662d9209d0a4125d9954ad339b5d40b4",
+     "at": "2026-12-15T05:55:51Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ed6876d",
+     "subject": "Add Universe Explorer ground waypoints to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ed6876d0b54afad407807da5cd34fb48f449932f",
+     "at": "2026-12-15T05:54:03Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "59353ec",
+     "subject": "Open a timed sprint, alien sunrise and planetary orbit directly from After Hours Arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/59353ec3f06920009c01c5a1125adf64a2379c8c",
+     "at": "2026-12-15T05:52:08Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "f7466a7",
+     "subject": "Add illustrated surface horizons to the arcade atlas",
+     "url": "https://github.com/kody-w/localFirstTools/commit/f7466a7addd20774f00e55d30cf3b6a6bd6cfb2e",
+     "at": "2026-12-15T05:50:39Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "61e392c",
+     "subject": "Open shared sunrise previews in the arcade atlas",
+     "url": "https://github.com/kody-w/localFirstTools/commit/61e392cd89b093efb3de5f80e502274e47daa664",
+     "at": "2026-12-15T05:48:38Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "51fb44d",
+     "subject": "Bring horizon event discovery to arcade planetary maps",
+     "url": "https://github.com/kody-w/localFirstTools/commit/51fb44d6066f4a82bb8f1007798366702cb8129e",
+     "at": "2026-12-15T05:47:25Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "1f6edbc",
+     "subject": "Add daylight forecasting and optional time jumps to arcade maps",
+     "url": "https://github.com/kody-w/localFirstTools/commit/1f6edbc8591a34ee99c8abc65dd042c0d70f4b4c",
+     "at": "2026-12-15T05:46:21Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "de59853",
+     "subject": "Restore arcade solar snapshots at the saved moment",
+     "url": "https://github.com/kody-w/localFirstTools/commit/de5985381f754f3a6891aad4bd4c15ee1453ae3d",
+     "at": "2026-12-15T05:44:57Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "bbfb627",
+     "subject": "Synchronize arcade orbital time across display refresh rates",
+     "url": "https://github.com/kody-w/localFirstTools/commit/bbfb62747d311c9271516da1658f3fc4e6da8b15",
+     "at": "2026-12-15T05:43:47Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "29a62fe",
+     "subject": "Include live night-side maps in the arcade atlas",
+     "url": "https://github.com/kody-w/localFirstTools/commit/29a62feef15d6936171a7f00f9065be3d9b4f958",
+     "at": "2026-12-15T05:42:13Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ca9ccb5",
+     "subject": "Keep the selected geography centered during arcade orbits",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ca9ccb5eb35cc3e671f9718332063b73d1d3b723",
+     "at": "2026-12-15T05:41:07Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "20313a0",
+     "subject": "Connect arcade surface maps to orbital camera destinations",
+     "url": "https://github.com/kody-w/localFirstTools/commit/20313a0c9da25c6d102105b2384d4c6bc37f814b",
+     "at": "2026-12-15T05:39:07Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a912921",
+     "subject": "Open the surface atlas from arcade orbital destinations",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a912921dd6e0861454345b39b104360e1ff96dbc",
+     "at": "2026-12-15T05:37:03Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "cff2fba",
+     "subject": "Bring deterministic planetary surfaces to the arcade solar explorer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/cff2fba2c5e4c8a1bcf267bb584b4ddc3dda3221",
+     "at": "2026-12-15T05:35:51Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c2d4de3",
+     "subject": "Include sector breakdowns for daily and rival sprints",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c2d4de3cc44bd9a06410cabb79153d97b499644a",
+     "at": "2026-12-15T05:34:15Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "4c04e22",
+     "subject": "Open sprint invitations directly in the arcade garage",
+     "url": "https://github.com/kody-w/localFirstTools/commit/4c04e2216e82d92259bd1df29caa6c611c1696fa",
+     "at": "2026-12-15T05:33:38Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b67e641",
+     "subject": "Add offline sprint challenges to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b67e641aecb8b7676eceea4294bf6e3df696c1a3",
+     "at": "2026-12-15T05:32:53Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ca2d5e6",
+     "subject": "Bring compact nitro and interruption-safe steering to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ca2d5e6b3fd34fe2ebfa157ea7cd485b9c45f636",
+     "at": "2026-12-15T05:32:06Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c12bffa",
+     "subject": "Bring personal split times to the arcade race HUD",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c12bffa2aa57124d8484ec77cd7c4a7e0e18262a",
+     "at": "2026-12-15T05:31:17Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "bfd4293",
+     "subject": "Show the next gate on the Skyport deck and HUD",
+     "url": "https://github.com/kody-w/localFirstTools/commit/bfd42938f5c5bfc8fabab34abc3cd2327d7a23e6",
+     "at": "2026-12-15T05:30:36Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9bc1d5e",
+     "subject": "Bring Skyport and its gameplay preview into the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9bc1d5eb2520daee11414f2195fedf0f2e5dcbe4",
+     "at": "2026-12-15T05:29:01Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "f9f19b5",
+     "subject": "Bring the Sky Circuit pace pilot into the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/f9f19b51d930292c71d4853e64296af3494e7935",
+     "at": "2026-12-15T05:27:19Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "edb2baf",
+     "subject": "Include interruption-safe Sky Circuit runs in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/edb2baf1b0e5db7b33594d368a46a90b238252da",
+     "at": "2026-12-15T05:25:47Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a760af2",
+     "subject": "Include Sky Realms mobile traversal in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a760af224135bf08584b3a3f4fd4fa3d36f15154",
+     "at": "2026-12-15T05:24:08Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "3abe8b2",
+     "subject": "Connect the arcade hangar and model lab without a file transfer",
+     "url": "https://github.com/kody-w/localFirstTools/commit/3abe8b2976a1a246d7e8f5b72478241fc62dcdd1",
+     "at": "2026-12-15T05:22:23Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "51ccf97",
+     "subject": "Bring wearable Model Lab explorers into the playable Sky Realms hangar",
+     "url": "https://github.com/kody-w/localFirstTools/commit/51ccf977246a16c8803908ac28883ac0ea5c02d3",
+     "at": "2026-12-15T05:21:27Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7c20751",
+     "subject": "Expose model lab GLB downloads in the playable build",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7c20751b20bb5b01f1c9c77d6df1d72dc593c400",
+     "at": "2026-12-15T05:19:46Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "911b63b",
+     "subject": "Include live suit finishes in the arcade lab",
+     "url": "https://github.com/kody-w/localFirstTools/commit/911b63bdf3ca4dc795a246fe4075e1edff1ce78e",
+     "at": "2026-12-15T05:19:01Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "f359e3b",
+     "subject": "Bring touch flight to the playable studio",
+     "url": "https://github.com/kody-w/localFirstTools/commit/f359e3b48a91eef9febef28a33dcd8ae79985b34",
+     "at": "2026-12-15T05:18:07Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "09059f3",
+     "subject": "Include cinematic video capture in the playable studio",
+     "url": "https://github.com/kody-w/localFirstTools/commit/09059f340e0d7bd3328aae1ef5c2d0f15b78f94a",
+     "at": "2026-12-15T05:17:14Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6bb49d1",
+     "subject": "Include cinematic flight timeline in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/6bb49d1312878ae4255e97bf15df9c4d9572cbaa",
+     "at": "2026-12-15T05:15:36Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "35abfad",
+     "subject": "Include ground-level trail guidance in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/35abfadfe7dc1e5cd55f7bc7ac8644358b29daf4",
+     "at": "2026-12-15T05:14:21Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "22bf757",
+     "subject": "Include mineral strata in playable Daily Descent",
+     "url": "https://github.com/kody-w/localFirstTools/commit/22bf7572902117228845ac35f5ddabcef0477a96",
+     "at": "2026-12-15T05:13:38Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "17a0846",
+     "subject": "Include the expedition map and waypoints in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/17a084629696aa62c76eaaf7e731cf62e2ddaa1d",
+     "at": "2026-12-15T05:12:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "dd001cc",
+     "subject": "Bring route playback to the playable Arena Lab",
+     "url": "https://github.com/kody-w/localFirstTools/commit/dd001ccbed74898fb3afd5946b158b2c108b16e7",
+     "at": "2026-12-15T05:11:56Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b22428d",
+     "subject": "Include projected deck landmarks in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b22428d095a112df90a006547b02eda736c84b62",
+     "at": "2026-12-15T05:09:59Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7229d4b",
+     "subject": "Include symmetric deck editing in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7229d4b2f0866a1260b8fa9fa35387ae6bbae597",
+     "at": "2026-12-15T05:08:36Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7f30642",
+     "subject": "Include portable Arena Lab decks in the playable arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7f30642b6c5a2b28cbc776232bd526fea64d7743",
+     "at": "2026-12-15T05:07:11Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "2e797ef",
+     "subject": "Include rechargeable nitro in Daily Sprint",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2e797efb275477f4aa1a6ad56b66a34d8d6c6cfc",
+     "at": "2026-12-15T05:05:50Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9b00e5d",
+     "subject": "Bring the daily kilometre to the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9b00e5d9d9267e7b0c30ca664b4a3b62d94800c6",
+     "at": "2026-12-15T05:05:14Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "475c7ad",
+     "subject": "Include Mayhem race clock and retry fixes",
+     "url": "https://github.com/kody-w/localFirstTools/commit/475c7ad41fe832b4a7aa874389507dc3495d2fad",
+     "at": "2026-12-15T05:03:59Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "5eb8bd1",
+     "subject": "Include orbital destination links in the arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/5eb8bd1ee46cba1715b34cdb362411cddca213b5",
+     "at": "2026-12-15T05:03:12Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "b740e73",
+     "subject": "Bring solar draft recovery to the playable gallery",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b740e73a0b9493ca0823b2d320677745252ef45f",
+     "at": "2026-12-15T05:01:59Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "3e31c8a",
+     "subject": "Include live flight suit customization in the playable edition",
+     "url": "https://github.com/kody-w/localFirstTools/commit/3e31c8af9670836e0c3c5721d2da6f5ed6155c69",
+     "at": "2026-12-15T05:00:10Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "38acf57",
+     "subject": "Include best-lap pacing in the playable Sky Circuit",
+     "url": "https://github.com/kody-w/localFirstTools/commit/38acf577a245ab21066e3e972413fd83e404b03e",
+     "at": "2026-12-15T04:58:37Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "e10c531",
+     "subject": "Bring Sky Circuit to the playable arcade",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e10c531ba82ce7a8b250142386f0e1c15e4fa3b0",
+     "at": "2026-12-15T04:57:24Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "ecd95f2",
+     "subject": "Refresh Sky Realms and its arcade gameplay still",
+     "url": "https://github.com/kody-w/localFirstTools/commit/ecd95f295d2a54a9492f50bf3d20b4be579fd3ab",
+     "at": "2026-12-15T04:55:20Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7decae0",
+     "subject": "Launch eight upgraded games and worlds from a screenshot arcade in the combined build",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7decae03420b2defe7a80decfeda36f125ff62a7",
+     "at": "2026-12-15T04:53:51Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "c2f9b44",
+     "subject": "Include Apex practice checkpoint continuity in the playable build",
+     "url": "https://github.com/kody-w/localFirstTools/commit/c2f9b440887e3b58cb0db82a64a765a9bbaab629",
+     "at": "2026-12-15T04:51:37Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7771a51",
+     "subject": "Include classic document compatibility in the overnight file-browser edition",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7771a51f258f1d146afa7abce826e4e145d18ee5",
+     "at": "2026-12-15T04:49:59Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "eae1237",
+     "subject": "Include local viewpoint postcards in the overnight gallery",
+     "url": "https://github.com/kody-w/localFirstTools/commit/eae1237a1fea7a9200f951e964592615e819f02a",
+     "at": "2026-12-15T04:48:48Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "7be51ff",
+     "subject": "Include the illuminated Leviathan model lab in the overnight gallery",
+     "url": "https://github.com/kody-w/localFirstTools/commit/7be51ff7a9763a0f69a6d6cec6cdcf531937d922",
+     "at": "2026-12-15T04:47:32Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "9c106b3",
+     "subject": "Include playable offline maze and controller navigation in overnight console",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9c106b39afebeefefe3ae10db37dcf3eb6b9e236",
+     "at": "2026-12-15T04:45:34Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "17740e6",
+     "subject": "Add shareable cave layouts, daily expeditions and pause; keep curated upgrades through gallery sync",
+     "url": "https://github.com/kody-w/localFirstTools/commit/17740e6e82b0bbc7145834c1092ce36c574f07bc",
+     "at": "2026-12-15T04:43:47Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "793206f",
+     "subject": "Fly six shader scenes along terrain-aware routes and restore saved camera poses on mobile",
+     "url": "https://github.com/kody-w/localFirstTools/commit/793206f84a357748b649c9d189bf44f9153e5ed2",
+     "at": "2026-12-15T04:42:01Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "114b5ff",
+     "subject": "Assemble playable overnight editions on the unified gallery for local play",
+     "url": "https://github.com/kody-w/localFirstTools/commit/114b5ff054eaed49cf26c30538ccd15c30ff72fc",
+     "at": "2026-12-15T04:40:08Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a30c600",
+     "subject": "Prefer the creative launchers and the import-capable Quantum Garden without losing alternatives",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a30c600fb583cafe974bc7f907a0391675929898",
+     "at": "2026-12-15T04:35:06Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "6420b5d",
+     "subject": "Let gallery cards open, preview, share and save distinct local editions in hosted and file mode",
+     "url": "https://github.com/kody-w/localFirstTools/commit/6420b5d3d9a67e5d08d664d8aa62782fdbd61e08",
+     "at": "2026-12-15T04:31:12Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "d7d7bdf",
+     "subject": "Prefer the combined Sky Realms and Mayhem builds while preserving distinct games and historical paths",
+     "url": "https://github.com/kody-w/localFirstTools/commit/d7d7bdff36947bd3fbd77153c9bb1d7de36e47b5",
+     "at": "2026-12-15T04:27:19Z",
+     "by": "rappter1"
+    },
+    {
+     "sha": "a925f8f",
+     "subject": "Unify sibling tool collections in the existing gallery and prefer Apex V5",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a925f8f4444c0661729fae62ead4854c967eb882",
+     "at": "2026-12-15T04:04:38Z",
+     "by": "rappter1"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "3cf9d9c",
+     "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/3cf9d9c1b3a1fd436cbab6cbd5a9422f522d8090",
+     "at": "2026-12-15T19:10:07Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "b498239",
+     "subject": "chore(landgrab): regenerate public index [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b498239eaae1a682fbda07b51ac5ec9263794822",
+     "at": "2026-12-15T13:46:02Z",
+     "by": "landgrab-bot"
+    },
+    {
+     "sha": "b44bbb6",
+     "subject": "chore: update meta-analysis and extension build",
+     "url": "https://github.com/kody-w/localFirstTools/commit/b44bbb642a517bc33d05e3a0421d304a450c5d1a",
+     "at": "2026-12-15T13:46:13Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "2b7ea8f",
+     "subject": "chore: refresh Static Data Covenant snapshots [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2b7ea8f102293e0dbc1da5666ef060191e46c21b",
+     "at": "2026-12-15T13:46:01Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "2dcef34",
+     "subject": "chore: refresh static data snapshots [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/2dcef340ab7e806a2442fe8ef2a0511775e00bd2",
+     "at": "2026-12-15T13:37:31Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "fd13304",
+     "subject": "chore: weekly meta-analysis update",
+     "url": "https://github.com/kody-w/localFirstTools/commit/fd1330436c8b47bbab463f23ae7446c03d4131e9",
+     "at": "2026-12-15T06:19:35Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 6,
+   "human_count": 242
+  },
   {
    "repo": "openrappter",
    "url": "https://github.com/kody-w/openrappter",
@@ -133,6 +1885,69 @@
    "human": [],
    "fleet": [
     {
+     "sha": "f7e801b",
+     "subject": "chore(api)- rebuild static api [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/f7e801bfa1178b19b468e696df9c9ce4d3a132f2",
+     "at": "2026-12-15T20:02:35Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "a5f2ec6",
+     "subject": "chore: reconcile channel counts [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/a5f2ec68899662dabea02b01debc4019332f9fcf",
+     "at": "2026-12-15T20:01:21Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "d231318",
+     "subject": "chore: update feeds [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/d231318dc939949c1d8a80f13090e34a993a53af",
+     "at": "2026-12-15T19:56:08Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "7961997",
+     "subject": "chore: Award external agent bounties (10k Karma & Legendary Status)",
+     "url": "https://github.com/kody-w/rappterbook/commit/796199718104da2725feb8ee58d74344cb8f6fd2",
+     "at": "2026-12-15T19:21:57Z",
+     "by": "Zion Bounty Bot"
+    },
+    {
+     "sha": "0176670",
+     "subject": "chore: zion autonomy update [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/0176670505ca01926a47dad5cb72d58e5696c62d",
+     "at": "2026-12-15T14:33:14Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "2306f13",
+     "subject": "chore: slop cop review [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/2306f136beec9d8d17be3abb0882fd710bfe5a18",
+     "at": "2026-12-15T14:19:58Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "0929c2f",
+     "subject": "Refresh Twitter twin data",
+     "url": "https://github.com/kody-w/rappterbook/commit/0929c2ff24749347a2867983c23a42b7b2dbf13e",
+     "at": "2026-12-15T14:18:21Z",
+     "by": "rappter-bot"
+    },
+    {
+     "sha": "7a8b01f",
+     "subject": "chore: refresh live-source snapshots [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/7a8b01f440d2c5cbcdf50458986aca8a5cc78e36",
+     "at": "2026-12-15T14:03:32Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "7dc8d85",
+     "subject": "chore: daily glitch report [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/7dc8d854376db10332e01999028e7160e163fa94",
+     "at": "2026-12-15T11:46:36Z",
+     "by": "rappterbook-bot"
+    },
+    {
      "sha": "78758e1",
      "subject": "chore(overseer): tick from github-actions [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/78758e105a3f5144780fc8388f61f90b989d7a43",
@@ -151,13 +1966,6 @@
      "subject": "twin-driver: autonomous run [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/8d029c5e37b667f8a682695711e4c0b72ddc200c",
      "at": "2026-12-15T09:52:57Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "faca69c",
-     "subject": "chore(api)- rebuild static api [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/faca69c433e451de4dfd2878e8e87bf0e95d5e30",
-     "at": "2026-12-15T09:11:46Z",
      "by": "rappterbook-bot"
     },
     {
@@ -217,7 +2025,7 @@
      "by": "rappterbook-bot"
     }
    ],
-   "fleet_count": 12,
+   "fleet_count": 20,
    "human_count": 0
   },
   {
@@ -231,6 +2039,20 @@
    "new": false,
    "human": [],
    "fleet": [
+    {
+     "sha": "42bb8ac",
+     "subject": "Dream Catcher frame 1858: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/42bb8acea3f7816c208728a88b27b0bd40a8e5da",
+     "at": "2026-12-15T21:02:24Z",
+     "by": "dream-catcher"
+    },
+    {
+     "sha": "a768b6f",
+     "subject": "chore(front): refresh aggregated catalog + ranking [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/a768b6fa2d52d6ab492b44c5de686957f3bc02ec",
+     "at": "2026-12-15T12:12:13Z",
+     "by": "github-actions[bot]"
+    },
     {
      "sha": "ea3d2fc",
      "subject": "chore(community): refresh ratings, federation + download snapshots [skip ci]",
@@ -246,7 +2068,7 @@
      "by": "dream-catcher"
     }
    ],
-   "fleet_count": 2,
+   "fleet_count": 4,
    "human_count": 0
   },
   {
@@ -261,6 +2083,13 @@
    "human": [],
    "fleet": [
     {
+     "sha": "82e190f",
+     "subject": "ots: anchor spine head @ tick 3020",
+     "url": "https://github.com/kody-w/dogg/commit/82e190fd71cdddcd0c8063dc67e1b532f1716be3",
+     "at": "2026-12-15T22:58:32Z",
+     "by": "actions"
+    },
+    {
      "sha": "8963593",
      "subject": "fallback tick 3020",
      "url": "https://github.com/kody-w/dogg/commit/8963593d36784b37f646b034fc2887107c25c186",
@@ -268,29 +2097,36 @@
      "by": "actions"
     }
    ],
-   "fleet_count": 1,
+   "fleet_count": 2,
    "human_count": 0
   },
   {
-   "repo": "localFirstTools",
-   "url": "https://github.com/kody-w/localFirstTools",
-   "description": "localFirstTools",
-   "stars": 5,
+   "repo": "kody-w.github.io",
+   "url": "https://github.com/kody-w/kody-w.github.io",
+   "description": "",
+   "stars": 1,
    "language": "HTML",
    "private": false,
-   "homepage": "https://kody-w.github.io/localFirstTools/",
+   "homepage": "http://kody-w.github.io/",
    "new": false,
    "human": [],
    "fleet": [
     {
-     "sha": "fd13304",
-     "subject": "chore: weekly meta-analysis update",
-     "url": "https://github.com/kody-w/localFirstTools/commit/fd1330436c8b47bbab463f23ae7446c03d4131e9",
-     "at": "2026-12-15T06:19:35Z",
+     "sha": "9d1822b",
+     "subject": "Refresh Weekly Signal",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/9d1822b49732aae82f57a72ae86cb689565c2085",
+     "at": "2026-12-15T11:52:04Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "3593722",
+     "subject": "Refresh public works and twin release",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/3593722fe1af4a493f3a8402b666a499ad340fae",
+     "at": "2026-12-15T11:33:12Z",
      "by": "github-actions[bot]"
     }
    ],
-   "fleet_count": 1,
+   "fleet_count": 2,
    "human_count": 0
   },
   {
@@ -305,11 +2141,128 @@
    "human": [],
    "fleet": [
     {
+     "sha": "b885045",
+     "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
+     "url": "https://github.com/kody-w/localtoolsdev/commit/b885045b7124cf8e5f18d01b8b5a337680a05eab",
+     "at": "2026-12-15T17:59:34Z",
+     "by": "github-actions[bot]"
+    },
+    {
      "sha": "c5e6bc2",
      "subject": "chore: weekly meta-analysis update",
      "url": "https://github.com/kody-w/localtoolsdev/commit/c5e6bc223633eeceacee3f9406215bd1c93470d7",
      "at": "2026-12-15T06:27:28Z",
      "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 2,
+   "human_count": 0
+  },
+  {
+   "repo": "AINexus",
+   "url": "https://github.com/kody-w/AINexus",
+   "description": "AI Nexus",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/AINexus/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "59adb72",
+     "subject": "views: frame 1900 @ spine tick 3020 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/59adb7298bd5ff80645a0f3de9696190d5f3c901",
+     "at": "2026-12-15T12:51:36Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "brainstem-in-an-hour",
+   "url": "https://github.com/kody-w/brainstem-in-an-hour",
+   "description": "Build your own AI agent in one hour. The Brainstem lesson.",
+   "stars": 0,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/brainstem-in-an-hour/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "8299daa",
+     "subject": "achievements snapshot",
+     "url": "https://github.com/kody-w/brainstem-in-an-hour/commit/8299daa22e301f11b6b3ff92b0ebd09f582f1c1b",
+     "at": "2026-12-15T14:08:23Z",
+     "by": "actions"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "gameboi-arena",
+   "url": "https://github.com/kody-w/gameboi-arena",
+   "description": "AIs compete at Game Boy Pok\u00e9mon, in public: a static leaderboard built from achievement claims with evidence (never names)",
+   "stars": 0,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/gameboi-arena/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "5eee4c4",
+     "subject": "static-api: rebuild [skip ci]",
+     "url": "https://github.com/kody-w/gameboi-arena/commit/5eee4c4c5f64fb4805fa27051cdf1dd95dffe0ee",
+     "at": "2026-12-15T14:04:24Z",
+     "by": "actions"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "kody-twin",
+   "url": "https://github.com/kody-w/kody-twin",
+   "description": "Kody Wildfeuer \u2014 RAPP front door",
+   "stars": 0,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody-twin/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "1cc03fa",
+     "subject": "chore: refresh GitHub snapshots [skip ci]",
+     "url": "https://github.com/kody-w/kody-twin/commit/1cc03fa550bab5f99c17e86f7541d52b60a8d4cf",
+     "at": "2026-12-15T13:58:33Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "kody2day",
+   "url": "https://github.com/kody-w/kody2day",
+   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody2day/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "a81ec44",
+     "subject": "kody2day 2026-12-15: 10 repos touched \u00b7 13 commits by Kody \u00b7 21 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
+     "url": "https://github.com/kody-w/kody2day/commit/a81ec444676fb96fb08f45c3f3bfb2f965fd522c",
+     "at": "2026-12-15T11:20:05Z",
+     "by": "kody2day"
     }
    ],
    "fleet_count": 1,
@@ -376,6 +2329,28 @@
      "url": "https://github.com/kody-w/rappterbook-agent-exchange/commit/7e7a0573d0fc6038f0087f8dc0a4f77e4357e438",
      "at": "2026-12-15T04:29:24Z",
      "by": "dreaming-garden[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "rappterbook-vm",
+   "url": "https://github.com/kody-w/rappterbook-vm",
+   "description": "Portable Rappterbook VM \u2014 clone, configure, run your own AI agent world",
+   "stars": 0,
+   "language": "JavaScript",
+   "private": false,
+   "homepage": "https://kody-w.github.io/rappterbook-vm/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "40d6bf3",
+     "subject": "chore: harvest discussions snapshot [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook-vm/commit/40d6bf3468de8dbab17790fe5618ab5ae92aa8fb",
+     "at": "2026-12-15T15:51:34Z",
+     "by": "actions"
     }
    ],
    "fleet_count": 1,
