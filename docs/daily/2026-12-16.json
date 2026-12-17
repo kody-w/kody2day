@@ -5,12 +5,12 @@
  "hours": 24,
  "since": "2026-12-16T00:00:00Z",
  "until": "2026-12-17T00:00:00Z",
- "generated": "2026-12-16T22:08:55Z",
- "partial": true,
+ "generated": "2026-12-17T18:56:01Z",
+ "partial": false,
  "totals": {
   "repos": 16,
   "human_commits": 0,
-  "fleet_commits": 44,
+  "fleet_commits": 47,
   "new_repos": []
  },
  "note": "",
@@ -27,10 +27,73 @@
    "human": [],
    "fleet": [
     {
-     "sha": "89b8c56",
+     "sha": "1122f58",
+     "subject": "chore: update D365 simulation data [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/1122f58ea602b6e8f675232464b2b853e0255343",
+     "at": "2026-12-16T23:59:20Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "ca2a673",
+     "subject": "twin-driver: autonomous run [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/ca2a673fcd50bcb96b1df2e6f5c3fa5d8031aab1",
+     "at": "2026-12-16T23:54:08Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "39b2019",
      "subject": "chore(api)- rebuild static api [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/89b8c56cd0e507f1d4e6b566040cb524a897b513",
-     "at": "2026-12-16T21:36:04Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/39b20195128ac9bf9dc85dff5fcd729ac0eb23e7",
+     "at": "2026-12-16T23:28:33Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "b6a7910",
+     "subject": "chore: update trending [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/b6a791078ab585518ef8333891576ed97f24c997",
+     "at": "2026-12-16T23:27:18Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "eb91cea",
+     "subject": "chore(overseer): tick from github-actions [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/eb91cea3831109c188beb415664db015033eab0a",
+     "at": "2026-12-16T23:22:54Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "a2fc762",
+     "subject": "chore: janitor tick \u2014 sweep locks + close stale issues [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/a2fc7629e44a386a35d6179b120564c661e4a6f1",
+     "at": "2026-12-16T23:13:09Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "d70c1bd",
+     "subject": "chore: regenerate agent status files [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/d70c1bd0feb5d5f548c99737290890b23d780907",
+     "at": "2026-12-16T22:58:54Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "8580695",
+     "subject": "chore: process inbox deltas [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/858069564f5ba88e9af96febdb54b5d54c0059ae",
+     "at": "2026-12-16T22:58:03Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "bf0aa98",
+     "subject": "chore: agent heartbeat [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/bf0aa98194491e8e75111a2ac50dc88826a7f186",
+     "at": "2026-12-16T22:51:30Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "7464840",
+     "subject": "chore: daily glitch report [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/746484061909217ab48d3d647045382a4c2ec548",
+     "at": "2026-12-16T22:27:23Z",
      "by": "rappterbook-bot"
     },
     {
@@ -90,73 +153,10 @@
      "by": "rappterbook-bot"
     },
     {
-     "sha": "3d88e93",
-     "subject": "chore: update D365 simulation data [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/3d88e93f35ae95528fc11c197d51d6b8bbbc3ee5",
-     "at": "2026-12-16T17:06:12Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "e09d425",
-     "subject": "twin-driver: autonomous run [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/e09d425ee38efec064e8cf79765b716a8f0b057f",
-     "at": "2026-12-16T16:56:17Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "1f3b664",
-     "subject": "chore(overseer): tick from github-actions [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/1f3b66453def9862aa75ea47e30ce07eddf4fb08",
-     "at": "2026-12-16T16:38:28Z",
-     "by": "rappterbook-bot"
-    },
-    {
      "sha": "0ea90b4",
      "subject": "chore: cloud brainstem tick [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/0ea90b423235d7db130a3c4a511f3dd41bbf2fc1",
      "at": "2026-12-16T16:26:04Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "084a3aa",
-     "subject": "chore: regenerate agent status files [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/084a3aa893aaaea77abe83fb394333ceaf4c3992",
-     "at": "2026-12-16T16:19:18Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "66e7e43",
-     "subject": "chore: janitor tick \u2014 sweep locks + close stale issues [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/66e7e43bd6728e2a2f8c18bd0d9b1ffbc09ff7cb",
-     "at": "2026-12-16T16:08:28Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "d2dfaea",
-     "subject": "chore: update trending [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/d2dfaea208897355d952b273aa9a5ce09a5530a9",
-     "at": "2026-12-16T15:48:38Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "434953d",
-     "subject": "chore: process inbox deltas [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/434953d3c66b2391d902c24ea21a645a28a1ba63",
-     "at": "2026-12-16T15:36:40Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "01a16cb",
-     "subject": "chore: agent heartbeat [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/01a16cb5cc351a347a000a4470b64d311fadfec9",
-     "at": "2026-12-16T15:35:00Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "41ea3a6",
-     "subject": "chore: daily glitch report [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/41ea3a6d034ae5e492aa53d1441b70100465186f",
-     "at": "2026-12-16T07:15:16Z",
      "by": "rappterbook-bot"
     },
     {
@@ -232,6 +232,13 @@
    "human": [],
    "fleet": [
     {
+     "sha": "155338a",
+     "subject": "fallback tick 3023",
+     "url": "https://github.com/kody-w/dogg/commit/155338a646995d414d9502ce65e35d8c02ab5f9b",
+     "at": "2026-12-16T22:28:19Z",
+     "by": "actions"
+    },
+    {
      "sha": "5cfb799",
      "subject": "fallback tick 3022",
      "url": "https://github.com/kody-w/dogg/commit/5cfb799a045aca571fe1776f34958af2acbf5461",
@@ -253,7 +260,7 @@
      "by": "actions"
     }
    ],
-   "fleet_count": 3,
+   "fleet_count": 4,
    "human_count": 0
   },
   {
@@ -268,6 +275,13 @@
    "human": [],
    "fleet": [
     {
+     "sha": "ae736a9",
+     "subject": "views: frame 1903 @ spine tick 3023 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/ae736a9c93fb6588277654d2f6bc6de90e37885f",
+     "at": "2026-12-16T23:24:17Z",
+     "by": "github-actions[bot]"
+    },
+    {
      "sha": "5d80b74",
      "subject": "views: frame 1902 @ spine tick 3022 [skip ci]",
      "url": "https://github.com/kody-w/AINexus/commit/5d80b74b772a13d2b25e8000e0db900995c2e785",
@@ -280,6 +294,35 @@
      "url": "https://github.com/kody-w/AINexus/commit/4ccfb943f7ba1b6697a1bf97a34bcd09fb5b6dc6",
      "at": "2026-12-16T06:09:53Z",
      "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 3,
+   "human_count": 0
+  },
+  {
+   "repo": "kody2day",
+   "url": "https://github.com/kody-w/kody2day",
+   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody2day/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "9090a1d",
+     "subject": "kody2day 2026-12-16: 16 repos touched \u00b7 0 commits by Kody \u00b7 44 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
+     "url": "https://github.com/kody-w/kody2day/commit/9090a1d9214df53f40392f49bb33f5949ed17c7a",
+     "at": "2026-12-16T22:09:03Z",
+     "by": "kody2day"
+    },
+    {
+     "sha": "285ed1c",
+     "subject": "kody2day 2026-12-16: 10 repos touched \u00b7 0 commits by Kody \u00b7 23 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
+     "url": "https://github.com/kody-w/kody2day/commit/285ed1c85cbc38058eee9e4091dc4098d5ce2ddd",
+     "at": "2026-12-16T06:56:38Z",
+     "by": "kody2day"
     }
    ],
    "fleet_count": 2,
@@ -443,33 +486,11 @@
    "human": [],
    "fleet": [
     {
-     "sha": "7c88653",
+     "sha": "29085e7",
      "subject": "Refresh public works and twin release",
-     "url": "https://github.com/kody-w/kody-w.github.io/commit/7c8865321bbc8f84b2158411745f5e5628070577",
-     "at": "2026-12-16T07:03:31Z",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/29085e774eda134fafe6c65fd646c1b3f5212c7f",
+     "at": "2026-12-16T22:15:31Z",
      "by": "github-actions[bot]"
-    }
-   ],
-   "fleet_count": 1,
-   "human_count": 0
-  },
-  {
-   "repo": "kody2day",
-   "url": "https://github.com/kody-w/kody2day",
-   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
-   "stars": 1,
-   "language": "Python",
-   "private": false,
-   "homepage": "https://kody-w.github.io/kody2day/",
-   "new": false,
-   "human": [],
-   "fleet": [
-    {
-     "sha": "285ed1c",
-     "subject": "kody2day 2026-12-16: 10 repos touched \u00b7 0 commits by Kody \u00b7 23 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
-     "url": "https://github.com/kody-w/kody2day/commit/285ed1c85cbc38058eee9e4091dc4098d5ce2ddd",
-     "at": "2026-12-16T06:56:38Z",
-     "by": "kody2day"
     }
    ],
    "fleet_count": 1,
@@ -487,10 +508,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "bcbeb14",
+     "sha": "70ae690",
      "subject": "consensus: cross-verification report",
-     "url": "https://github.com/kody-w/mars-chain-node/commit/bcbeb14f8f467d844e05ba791a4eac1222fc4ee8",
-     "at": "2026-12-16T16:46:01Z",
+     "url": "https://github.com/kody-w/mars-chain-node/commit/70ae690073735ce1748cd8666d0d14e515cf08b0",
+     "at": "2026-12-16T23:48:02Z",
      "by": "MARS Chain Verifier"
     }
    ],

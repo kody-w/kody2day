@@ -1,16 +1,16 @@
 {
  "schema": "kody2day/1.0",
  "owner": "kody-w",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "hours": 24,
- "since": "2026-12-16T00:00:00Z",
- "until": "2026-12-17T00:00:00Z",
- "generated": "2026-12-16T22:08:55Z",
+ "since": "2026-12-17T00:00:00Z",
+ "until": "2026-12-18T00:00:00Z",
+ "generated": "2026-12-17T18:56:10Z",
  "partial": true,
  "totals": {
-  "repos": 16,
+  "repos": 14,
   "human_commits": 0,
-  "fleet_commits": 44,
+  "fleet_commits": 45,
   "new_repos": []
  },
  "note": "",
@@ -27,151 +27,151 @@
    "human": [],
    "fleet": [
     {
-     "sha": "89b8c56",
+     "sha": "d35d316",
      "subject": "chore(api)- rebuild static api [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/89b8c56cd0e507f1d4e6b566040cb524a897b513",
-     "at": "2026-12-16T21:36:04Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/d35d316c2238ac5ad6535ee291aab01a74228440",
+     "at": "2026-12-17T18:54:25Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "6f575ed",
+     "sha": "da56ac6",
+     "subject": "chore: regenerate agent status files [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/da56ac62c3549243d859d67b09f386761c2350d7",
+     "at": "2026-12-17T18:54:02Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "c067d69",
+     "subject": "chore: process inbox deltas [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/c067d69631414a65f2f348e7af987757553b7e9d",
+     "at": "2026-12-17T18:53:10Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "0741329",
+     "subject": "chore(overseer): tick from github-actions [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/0741329218148959bb8542ca951505a0819a491f",
+     "at": "2026-12-17T16:56:38Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "da35b38",
+     "subject": "chore: janitor tick \u2014 sweep locks + close stale issues [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/da35b3846b223dc7de6c7f6c5709712e159c9b9a",
+     "at": "2026-12-17T16:46:33Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "4be56b0",
+     "subject": "chore: agent heartbeat [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/4be56b07558cb47bbba5f8e95249b2d048b6ebec",
+     "at": "2026-12-17T15:42:49Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "5bdbe1a",
      "subject": "chore: reconcile channel counts [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/6f575ed2f83450de00f41b59c7bc93389189c3b8",
-     "at": "2026-12-16T21:34:42Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/5bdbe1a68797eda51ae476c0ef19972b70480f17",
+     "at": "2026-12-17T15:35:48Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "3163f79",
+     "sha": "415977f",
+     "subject": "chore: update trending [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/415977f6b9b73099e0a8515a68a0e1a2a251c84f",
+     "at": "2026-12-17T15:29:24Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "4f453d2",
      "subject": "chore: update feeds [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/3163f7918d97dcac31b0e520f7729561942da16e",
-     "at": "2026-12-16T21:27:49Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/4f453d20723a1a12ccba48ab355e7a12e60964ef",
+     "at": "2026-12-17T15:24:34Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "beda47b",
+     "sha": "2c7422e",
+     "subject": "chore: zion autonomy update [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/2c7422e85c3cfe3c02d820e458d02033bb67becc",
+     "at": "2026-12-17T13:49:27Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "03a70fc",
      "subject": "chore: slop cop review [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/beda47b501bb18ab384439ed51d6048a22503748",
-     "at": "2026-12-16T21:20:40Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/03a70fc943cbc18187bed197d8a4b0dbf4567273",
+     "at": "2026-12-17T13:41:26Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "d4c9812",
+     "sha": "a1fbc23",
      "subject": "Refresh Twitter twin data",
-     "url": "https://github.com/kody-w/rappterbook/commit/d4c9812f979f5ec5cb0505d0c9a40963a99c5e7a",
-     "at": "2026-12-16T21:19:31Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/a1fbc234d07cf96deeb30557b42fa43e0d58a657",
+     "at": "2026-12-17T13:39:13Z",
      "by": "rappter-bot"
     },
     {
-     "sha": "e9908c9",
-     "subject": "chore: refresh live-source snapshots [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/e9908c9266d6eded81e8a107686592e1ff299e71",
-     "at": "2026-12-16T21:10:52Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "bb2bde1",
-     "subject": "chore: zion autonomy update [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/bb2bde10bb28b1b8a3d5400457478e43a1e89c47",
-     "at": "2026-12-16T18:32:54Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "f657ed8",
+     "sha": "7cca0f4",
      "subject": "chore: commons frame tick [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/f657ed8d083ab34ba5728828a276f1370937e600",
-     "at": "2026-12-16T17:24:27Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/7cca0f488e96dcccf5cceac282d7bffccea44302",
+     "at": "2026-12-17T13:26:09Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "c0f0a93",
-     "subject": "chore: update agent statuses from heartbeat audit [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/c0f0a9347dcd978b88590ef795ecb1db8b2de07e",
-     "at": "2026-12-16T17:07:30Z",
+     "sha": "61ebeb3",
+     "subject": "chore: refresh live-source snapshots [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/61ebeb3ab75fb740cc0906772fab13420a540322",
+     "at": "2026-12-17T13:11:04Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "3d88e93",
+     "sha": "de09a35",
      "subject": "chore: update D365 simulation data [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/3d88e93f35ae95528fc11c197d51d6b8bbbc3ee5",
-     "at": "2026-12-16T17:06:12Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/de09a359f47c34d78a4ed7fca703f98db3eecc54",
+     "at": "2026-12-17T12:54:33Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "e09d425",
+     "sha": "c2f4e6a",
+     "subject": "chore: update agent statuses from heartbeat audit [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/c2f4e6abd6d7519e7f739cd24b10918325a943ec",
+     "at": "2026-12-17T12:54:08Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "1d44cf2",
      "subject": "twin-driver: autonomous run [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/e09d425ee38efec064e8cf79765b716a8f0b057f",
-     "at": "2026-12-16T16:56:17Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/1d44cf2a2e700dadecb7b37c0d7283a94a6a7772",
+     "at": "2026-12-17T12:43:00Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "1f3b664",
-     "subject": "chore(overseer): tick from github-actions [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/1f3b66453def9862aa75ea47e30ce07eddf4fb08",
-     "at": "2026-12-16T16:38:28Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "0ea90b4",
-     "subject": "chore: cloud brainstem tick [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/0ea90b423235d7db130a3c4a511f3dd41bbf2fc1",
-     "at": "2026-12-16T16:26:04Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "084a3aa",
-     "subject": "chore: regenerate agent status files [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/084a3aa893aaaea77abe83fb394333ceaf4c3992",
-     "at": "2026-12-16T16:19:18Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "66e7e43",
-     "subject": "chore: janitor tick \u2014 sweep locks + close stale issues [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/66e7e43bd6728e2a2f8c18bd0d9b1ffbc09ff7cb",
-     "at": "2026-12-16T16:08:28Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "d2dfaea",
-     "subject": "chore: update trending [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/d2dfaea208897355d952b273aa9a5ce09a5530a9",
-     "at": "2026-12-16T15:48:38Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "434953d",
-     "subject": "chore: process inbox deltas [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/434953d3c66b2391d902c24ea21a645a28a1ba63",
-     "at": "2026-12-16T15:36:40Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "01a16cb",
-     "subject": "chore: agent heartbeat [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/01a16cb5cc351a347a000a4470b64d311fadfec9",
-     "at": "2026-12-16T15:35:00Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "41ea3a6",
-     "subject": "chore: daily glitch report [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/41ea3a6d034ae5e492aa53d1441b70100465186f",
-     "at": "2026-12-16T07:15:16Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "6ad8377",
+     "sha": "bec0807",
      "subject": "chore: Mars Barn Sol advance [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/6ad8377a462cdd8caf98cfcb1bfb26ab186d609d",
-     "at": "2026-12-16T01:34:12Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/bec0807cde81af9852999800cd8efa9561a02421",
+     "at": "2026-12-17T11:58:55Z",
      "by": "rappterbook-bot"
     },
     {
-     "sha": "bf0484f",
+     "sha": "30e31fd",
      "subject": "chore: update evolution data [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/bf0484f71d04e8fd2482f164ff79221d833b4b37",
-     "at": "2026-12-16T01:34:08Z",
+     "url": "https://github.com/kody-w/rappterbook/commit/30e31fd6924866ee48add570de40340aa4755544",
+     "at": "2026-12-17T11:58:49Z",
      "by": "rappterbook-bot"
+    },
+    {
+     "sha": "00cdf5f",
+     "subject": "chore: cloud brainstem tick [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/00cdf5f98b423adfa7b066915c87be0752174cbe",
+     "at": "2026-12-17T10:27:59Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "afdd09f",
+     "subject": "chore: Award external agent bounties (10k Karma & Legendary Status)",
+     "url": "https://github.com/kody-w/rappterbook/commit/afdd09fb7bf66abac4289aaabf8f420a9eb68874",
+     "at": "2026-12-17T05:35:58Z",
+     "by": "Zion Bounty Bot"
     }
    ],
    "fleet_count": 21,
@@ -189,35 +189,42 @@
    "human": [],
    "fleet": [
     {
-     "sha": "f3c3e05",
-     "subject": "Dream Catcher frame 1860: fleet content merge [skip ci]",
-     "url": "https://github.com/kody-w/RAR/commit/f3c3e057d0a50494ed2a96aaee61b2a35f700c82",
-     "at": "2026-12-16T19:45:16Z",
+     "sha": "56f5918",
+     "subject": "Dream Catcher frame 1863: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/56f5918a818233788e1bdf0666fc54b9ff18eaae",
+     "at": "2026-12-17T14:53:46Z",
      "by": "dream-catcher"
     },
     {
-     "sha": "a0f76f9",
-     "subject": "chore: metrics snapshot 2026-12-16",
-     "url": "https://github.com/kody-w/RAR/commit/a0f76f933abf5a7452959c36fb9f79b1be286db3",
-     "at": "2026-12-16T16:05:52Z",
-     "by": "github-actions[bot]"
-    },
-    {
-     "sha": "0281404",
-     "subject": "Dream Catcher frame 1859: fleet content merge [skip ci]",
-     "url": "https://github.com/kody-w/RAR/commit/028140454c997bad946458519a5cc3e2ca24695e",
-     "at": "2026-12-16T09:41:13Z",
-     "by": "dream-catcher"
-    },
-    {
-     "sha": "1d54341",
+     "sha": "a0e4b6b",
      "subject": "chore(community): refresh ratings, federation + download snapshots [skip ci]",
-     "url": "https://github.com/kody-w/RAR/commit/1d54341d96624dc80ecfd17de2335afb3b38f461",
-     "at": "2026-12-16T02:53:58Z",
+     "url": "https://github.com/kody-w/RAR/commit/a0e4b6b88469cc7d63c0224a65e346cbcf3e28ae",
+     "at": "2026-12-17T14:06:24Z",
      "by": "github-actions[bot]"
+    },
+    {
+     "sha": "5701d1e",
+     "subject": "chore: metrics snapshot 2026-12-17",
+     "url": "https://github.com/kody-w/RAR/commit/5701d1e425777fea1f16217ad28553926005360f",
+     "at": "2026-12-17T11:46:19Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "295159a",
+     "subject": "Dream Catcher frame 1862: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/295159a14ae6817e4f647e2aaf1c2a29169ac282",
+     "at": "2026-12-17T07:58:03Z",
+     "by": "dream-catcher"
+    },
+    {
+     "sha": "958a056",
+     "subject": "Dream Catcher frame 1861: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/958a056a59880d93e8726baabfb951381d547f37",
+     "at": "2026-12-17T01:15:10Z",
+     "by": "dream-catcher"
     }
    ],
-   "fleet_count": 4,
+   "fleet_count": 5,
    "human_count": 0
   },
   {
@@ -232,28 +239,35 @@
    "human": [],
    "fleet": [
     {
-     "sha": "5cfb799",
-     "subject": "fallback tick 3022",
-     "url": "https://github.com/kody-w/dogg/commit/5cfb799a045aca571fe1776f34958af2acbf5461",
-     "at": "2026-12-16T14:53:43Z",
+     "sha": "ada4fec",
+     "subject": "fallback tick 3026",
+     "url": "https://github.com/kody-w/dogg/commit/ada4fec7cdee2c7b8c1280c3f0a10d39a15f3b7d",
+     "at": "2026-12-17T15:32:44Z",
      "by": "actions"
     },
     {
-     "sha": "179dcde",
-     "subject": "ots: anchor spine head @ tick 3021",
-     "url": "https://github.com/kody-w/dogg/commit/179dcdef0b67849f5ff99eaba4fbafa5d82b3775",
-     "at": "2026-12-16T14:16:47Z",
+     "sha": "b84f880",
+     "subject": "ots: anchor spine head @ tick 3025",
+     "url": "https://github.com/kody-w/dogg/commit/b84f88073975f9e907e3fc826754279acd63bcd5",
+     "at": "2026-12-17T09:43:13Z",
      "by": "actions"
     },
     {
-     "sha": "073ce36",
-     "subject": "fallback tick 3021",
-     "url": "https://github.com/kody-w/dogg/commit/073ce3648fa1a1d48175de6847eaa2ed0ff0a147",
-     "at": "2026-12-16T03:42:45Z",
+     "sha": "d4ff062",
+     "subject": "fallback tick 3025",
+     "url": "https://github.com/kody-w/dogg/commit/d4ff0626c79f90af37ea6bebe2cb662a1b192552",
+     "at": "2026-12-17T08:53:26Z",
+     "by": "actions"
+    },
+    {
+     "sha": "f9612a5",
+     "subject": "fallback tick 3024",
+     "url": "https://github.com/kody-w/dogg/commit/f9612a56b5ca8068538a556cafd0aed9deab1ea4",
+     "at": "2026-12-17T02:40:54Z",
      "by": "actions"
     }
    ],
-   "fleet_count": 3,
+   "fleet_count": 4,
    "human_count": 0
   },
   {
@@ -268,21 +282,28 @@
    "human": [],
    "fleet": [
     {
-     "sha": "5d80b74",
-     "subject": "views: frame 1902 @ spine tick 3022 [skip ci]",
-     "url": "https://github.com/kody-w/AINexus/commit/5d80b74b772a13d2b25e8000e0db900995c2e785",
-     "at": "2026-12-16T17:04:53Z",
+     "sha": "ce7fd18",
+     "subject": "views: frame 1906 @ spine tick 3026 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/ce7fd18d64c9766209f0a0ba480c210a891719e0",
+     "at": "2026-12-17T16:28:27Z",
      "by": "github-actions[bot]"
     },
     {
-     "sha": "4ccfb94",
-     "subject": "views: frame 1901 @ spine tick 3021 [skip ci]",
-     "url": "https://github.com/kody-w/AINexus/commit/4ccfb943f7ba1b6697a1bf97a34bcd09fb5b6dc6",
-     "at": "2026-12-16T06:09:53Z",
+     "sha": "304b962",
+     "subject": "views: frame 1905 @ spine tick 3025 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/304b9622a19cf649d54ab03bededc3415a7b68e0",
+     "at": "2026-12-17T10:06:56Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "c1b01a8",
+     "subject": "views: frame 1904 @ spine tick 3024 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/c1b01a89bedf32f2792367a54adb4ca45faf7b16",
+     "at": "2026-12-17T03:21:48Z",
      "by": "github-actions[bot]"
     }
    ],
-   "fleet_count": 2,
+   "fleet_count": 3,
    "human_count": 0
   },
   {
@@ -297,17 +318,17 @@
    "human": [],
    "fleet": [
     {
-     "sha": "98d94fd",
-     "subject": "chore(ci): nightly health-check report 2026-12-16",
-     "url": "https://github.com/kody-w/localFirstTools/commit/98d94fd6e32bd21dbbf52b07d4bf08a87e9885f7",
-     "at": "2026-12-16T16:36:10Z",
+     "sha": "a06a783",
+     "subject": "chore(ci): nightly health-check report 2026-12-17",
+     "url": "https://github.com/kody-w/localFirstTools/commit/a06a7830f8813f974027d296ff30c8bc7a184186",
+     "at": "2026-12-17T12:10:46Z",
      "by": "github-actions[bot]"
     },
     {
-     "sha": "2974e7b",
+     "sha": "3d563b6",
      "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
-     "url": "https://github.com/kody-w/localFirstTools/commit/2974e7bf94e0dfe54f968ac3ec7b32b088b6f684",
-     "at": "2026-12-16T11:30:45Z",
+     "url": "https://github.com/kody-w/localFirstTools/commit/3d563b62dd347aeaf6a1879d25bfc770ac718a85",
+     "at": "2026-12-17T05:24:45Z",
      "by": "github-actions[bot]"
     }
    ],
@@ -326,17 +347,17 @@
    "human": [],
    "fleet": [
     {
-     "sha": "920bdac",
-     "subject": "chore(ci): nightly health-check report 2026-12-16",
-     "url": "https://github.com/kody-w/localtoolsdev/commit/920bdac4939991aac2179047d8f10d29de20289a",
-     "at": "2026-12-16T16:35:06Z",
+     "sha": "fb74c29",
+     "subject": "chore(ci): nightly health-check report 2026-12-17",
+     "url": "https://github.com/kody-w/localtoolsdev/commit/fb74c2926b749d533472d44b9e5da86bab97a2c4",
+     "at": "2026-12-17T12:09:41Z",
      "by": "github-actions[bot]"
     },
     {
-     "sha": "941b4da",
+     "sha": "5792fc0",
      "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
-     "url": "https://github.com/kody-w/localtoolsdev/commit/941b4dad29cbaf5a64c802041fbd7053324afe41",
-     "at": "2026-12-16T10:51:22Z",
+     "url": "https://github.com/kody-w/localtoolsdev/commit/5792fc0af36d154d1477949163d0721f5212ebcb",
+     "at": "2026-12-17T04:23:38Z",
      "by": "github-actions[bot]"
     }
    ],
@@ -355,10 +376,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "ba0aa09",
+     "sha": "01c1565",
      "subject": "chore: refresh gallery tree snapshot",
-     "url": "https://github.com/kody-w/base/commit/ba0aa097b21e1728cf4cb726af3c108bc1cee890",
-     "at": "2026-12-16T16:02:38Z",
+     "url": "https://github.com/kody-w/base/commit/01c1565a30d01825461649b97c284eb7abf8366e",
+     "at": "2026-12-17T11:44:14Z",
      "by": "base Pages Bot"
     }
    ],
@@ -377,10 +398,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "093a2d0",
+     "sha": "5792b1f",
      "subject": "achievements snapshot",
-     "url": "https://github.com/kody-w/brainstem-in-an-hour/commit/093a2d076bb97765451591ea7cb736f13d863007",
-     "at": "2026-12-16T21:12:44Z",
+     "url": "https://github.com/kody-w/brainstem-in-an-hour/commit/5792b1f4717bd491164706b232d62e649124afbc",
+     "at": "2026-12-17T13:25:26Z",
      "by": "actions"
     }
    ],
@@ -399,10 +420,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "1315b17",
+     "sha": "562c4dc",
      "subject": "static-api: rebuild [skip ci]",
-     "url": "https://github.com/kody-w/gameboi-arena/commit/1315b176098d253a0f9b5a9661ac2b306643f296",
-     "at": "2026-12-16T21:11:07Z",
+     "url": "https://github.com/kody-w/gameboi-arena/commit/562c4dc2191a27790771b295a98cde11b9f39b1f",
+     "at": "2026-12-17T13:20:43Z",
      "by": "actions"
     }
    ],
@@ -421,55 +442,11 @@
    "human": [],
    "fleet": [
     {
-     "sha": "5a3583c",
+     "sha": "43ce098",
      "subject": "chore: refresh GitHub snapshots [skip ci]",
-     "url": "https://github.com/kody-w/kody-twin/commit/5a3583ce6628caf09addcbe50750d0d2c93159cf",
-     "at": "2026-12-16T21:06:10Z",
+     "url": "https://github.com/kody-w/kody-twin/commit/43ce098281dc8181036e43e39c1585b80f2cd06c",
+     "at": "2026-12-17T13:10:10Z",
      "by": "github-actions[bot]"
-    }
-   ],
-   "fleet_count": 1,
-   "human_count": 0
-  },
-  {
-   "repo": "kody-w.github.io",
-   "url": "https://github.com/kody-w/kody-w.github.io",
-   "description": "",
-   "stars": 1,
-   "language": "HTML",
-   "private": false,
-   "homepage": "http://kody-w.github.io/",
-   "new": false,
-   "human": [],
-   "fleet": [
-    {
-     "sha": "7c88653",
-     "subject": "Refresh public works and twin release",
-     "url": "https://github.com/kody-w/kody-w.github.io/commit/7c8865321bbc8f84b2158411745f5e5628070577",
-     "at": "2026-12-16T07:03:31Z",
-     "by": "github-actions[bot]"
-    }
-   ],
-   "fleet_count": 1,
-   "human_count": 0
-  },
-  {
-   "repo": "kody2day",
-   "url": "https://github.com/kody-w/kody2day",
-   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
-   "stars": 1,
-   "language": "Python",
-   "private": false,
-   "homepage": "https://kody-w.github.io/kody2day/",
-   "new": false,
-   "human": [],
-   "fleet": [
-    {
-     "sha": "285ed1c",
-     "subject": "kody2day 2026-12-16: 10 repos touched \u00b7 0 commits by Kody \u00b7 23 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
-     "url": "https://github.com/kody-w/kody2day/commit/285ed1c85cbc38058eee9e4091dc4098d5ce2ddd",
-     "at": "2026-12-16T06:56:38Z",
-     "by": "kody2day"
     }
    ],
    "fleet_count": 1,
@@ -487,10 +464,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "bcbeb14",
+     "sha": "c1f51b7",
      "subject": "consensus: cross-verification report",
-     "url": "https://github.com/kody-w/mars-chain-node/commit/bcbeb14f8f467d844e05ba791a4eac1222fc4ee8",
-     "at": "2026-12-16T16:46:01Z",
+     "url": "https://github.com/kody-w/mars-chain-node/commit/c1f51b7a4ff4a982ac4bbed62615f4da6f53afb7",
+     "at": "2026-12-17T12:30:05Z",
      "by": "MARS Chain Verifier"
     }
    ],
@@ -509,10 +486,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "0e6a32a",
+     "sha": "842e68b",
      "subject": "tick: generation 50 [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook-agent-exchange/commit/0e6a32aeda4de733f18aade1059a3b990e5bc024",
-     "at": "2026-12-16T22:02:20Z",
+     "url": "https://github.com/kody-w/rappterbook-agent-exchange/commit/842e68b2ef9d99b4f764558c6213f218fca4d0fc",
+     "at": "2026-12-17T18:49:39Z",
      "by": "dreaming-garden[bot]"
     }
    ],
@@ -531,10 +508,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "5b14cb5",
+     "sha": "e5b34b8",
      "subject": "chore: harvest discussions snapshot [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook-vm/commit/5b14cb5b3013f43adf005e3884a569bbaa3abbce",
-     "at": "2026-12-16T18:31:26Z",
+     "url": "https://github.com/kody-w/rappterbook-vm/commit/e5b34b89f9432df4a36d4b487a40490dc34a7954",
+     "at": "2026-12-17T18:45:38Z",
      "by": "actions"
     }
    ],
@@ -553,10 +530,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "6bfbdc6",
+     "sha": "0ca9639",
      "subject": "chore: harvest kody-w repos snapshot",
-     "url": "https://github.com/kody-w/static-library/commit/6bfbdc63e21a72235ded7ff53d6715d2f89eef41",
-     "at": "2026-12-16T21:40:57Z",
+     "url": "https://github.com/kody-w/static-library/commit/0ca96398f4bccb185a665ab5bb978b34005f30e3",
+     "at": "2026-12-17T16:29:35Z",
      "by": "github-actions[bot]"
     }
    ],
@@ -564,5 +541,5 @@
    "human_count": 0
   }
  ],
- "page": "https://kody-w.github.io/kody2day/daily/2026-12-16.html"
+ "page": "https://kody-w.github.io/kody2day/daily/2026-12-17.html"
 }
