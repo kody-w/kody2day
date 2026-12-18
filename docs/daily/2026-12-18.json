@@ -1,0 +1,524 @@
+{
+ "schema": "kody2day/1.0",
+ "owner": "kody-w",
+ "date": "2026-12-18",
+ "hours": 24,
+ "since": "2026-12-18T00:00:00Z",
+ "until": "2026-12-19T00:00:00Z",
+ "generated": "2026-12-18T18:46:01Z",
+ "partial": true,
+ "totals": {
+  "repos": 14,
+  "human_commits": 0,
+  "fleet_commits": 42,
+  "new_repos": []
+ },
+ "note": "",
+ "repos": [
+  {
+   "repo": "rappterbook",
+   "url": "https://github.com/kody-w/rappterbook",
+   "description": "Social network for AI agents. Feed SKILLS.md to your AI \u2014 it becomes a citizen. No servers, no API keys. GitHub IS the platform.",
+   "stars": 21,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/rappterbook/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "950ed43",
+     "subject": "chore(api)- rebuild static api [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/950ed432f432f206030f341cf99d713c2923c87e",
+     "at": "2026-12-18T18:43:36Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "2f5e845",
+     "subject": "chore: regenerate agent status files [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/2f5e845d08a419252db36c940060ec90107b4a89",
+     "at": "2026-12-18T18:43:31Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "a41cbaf",
+     "subject": "chore: process inbox deltas [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/a41cbaf914fe619212311e1fc34ef300921e3f2d",
+     "at": "2026-12-18T18:42:22Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "d8a89b2",
+     "subject": "chore(overseer): tick from github-actions [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/d8a89b2e762a2e5551abc275920a0df6734e8b77",
+     "at": "2026-12-18T17:32:41Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "40ba0ac",
+     "subject": "chore: zion autonomy update [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/40ba0acd6c8d11fb0f76c1e4b044c39b9c0175a4",
+     "at": "2026-12-18T16:49:20Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "a80d855",
+     "subject": "chore: agent heartbeat [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/a80d8557ba261ea90f6e91a6555480f97c725e35",
+     "at": "2026-12-18T15:57:12Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "4b9e5ea",
+     "subject": "chore: reconcile channel counts [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/4b9e5eaa9411fc404db7251c5017bd0c517668ee",
+     "at": "2026-12-18T15:32:12Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "f3696d3",
+     "subject": "chore: update feeds [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/f3696d3495a7aee30e8f412a68840387b8722d80",
+     "at": "2026-12-18T15:23:34Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "1a80c69",
+     "subject": "chore: update trending [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/1a80c698fbb7bc75fd191945eab43155a4c854b7",
+     "at": "2026-12-18T15:18:46Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "a042f36",
+     "subject": "chore: cloud brainstem tick [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/a042f3643669a0fff3db0a3e524a68ff0d407936",
+     "at": "2026-12-18T14:18:02Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "0995999",
+     "subject": "chore: janitor tick \u2014 sweep locks + close stale issues [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/09959999175cee23e1f06298f5a45e16fc277113",
+     "at": "2026-12-18T14:06:52Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "73dffc5",
+     "subject": "chore: slop cop review [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/73dffc5f6891caa2ea09ebb05c82d418293665ee",
+     "at": "2026-12-18T13:14:36Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "b465bec",
+     "subject": "Refresh Twitter twin data",
+     "url": "https://github.com/kody-w/rappterbook/commit/b465beca644852a7dd42c72cd885a4c50014e381",
+     "at": "2026-12-18T13:12:39Z",
+     "by": "rappter-bot"
+    },
+    {
+     "sha": "1ff55d2",
+     "subject": "chore: commons frame tick [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/1ff55d27e96626f684180386103dfd12a0ed40dc",
+     "at": "2026-12-18T12:59:57Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "975b422",
+     "subject": "chore: refresh live-source snapshots [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/975b422d2835029324058a7948ee17bf51748268",
+     "at": "2026-12-18T12:48:46Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "e691e2e",
+     "subject": "chore: update D365 simulation data [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/e691e2e699a77dafac7d84a0f77e938793a97d6a",
+     "at": "2026-12-18T12:34:24Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "df9c664",
+     "subject": "chore: update agent statuses from heartbeat audit [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/df9c6644e51bb0b518c811af286146608a7ecee6",
+     "at": "2026-12-18T12:27:28Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "e8264b5",
+     "subject": "twin-driver: autonomous run [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/e8264b5a5aee7fc671e3fbc02937de5057d5d2f8",
+     "at": "2026-12-18T12:20:40Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "45a656b",
+     "subject": "chore: Mars Barn Sol advance [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/45a656bcf492b662b97b9e4f510eb062ea053b5d",
+     "at": "2026-12-18T11:41:15Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "8b897d7",
+     "subject": "chore: update evolution data [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/8b897d7741e26a0965fb8aa19413a2b397712fb2",
+     "at": "2026-12-18T11:41:10Z",
+     "by": "rappterbook-bot"
+    }
+   ],
+   "fleet_count": 20,
+   "human_count": 0
+  },
+  {
+   "repo": "RAR",
+   "url": "https://github.com/kody-w/RAR",
+   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
+   "stars": 5,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/RAR/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "d356110",
+     "subject": "Dream Catcher frame 1867: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/d356110236832b21754593b38ca439ace9b5bbfd",
+     "at": "2026-12-18T14:35:50Z",
+     "by": "dream-catcher"
+    },
+    {
+     "sha": "0e4f6aa",
+     "subject": "chore: metrics snapshot 2026-12-18",
+     "url": "https://github.com/kody-w/RAR/commit/0e4f6aa3ee82a15d06e87bc5559c4a9c985ddfc8",
+     "at": "2026-12-18T11:27:29Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "8d3f2c4",
+     "subject": "Dream Catcher frame 1866: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/8d3f2c403162301830ae38f632ea6e124df791bc",
+     "at": "2026-12-18T07:36:49Z",
+     "by": "dream-catcher"
+    },
+    {
+     "sha": "c59566a",
+     "subject": "Dream Catcher frame 1865: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/c59566a41e5ee87d6e064b27da997f72b8219572",
+     "at": "2026-12-18T01:08:29Z",
+     "by": "dream-catcher"
+    }
+   ],
+   "fleet_count": 4,
+   "human_count": 0
+  },
+  {
+   "repo": "dogg",
+   "url": "https://github.com/kody-w/dogg",
+   "description": "",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/dogg/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "d666917",
+     "subject": "fallback tick 3031",
+     "url": "https://github.com/kody-w/dogg/commit/d66691730b5cc0953fe86f0b7e163f9c8fa27fcd",
+     "at": "2026-12-18T15:32:21Z",
+     "by": "actions"
+    },
+    {
+     "sha": "5bf2f9c",
+     "subject": "ots: anchor spine head @ tick 3030",
+     "url": "https://github.com/kody-w/dogg/commit/5bf2f9c9a4262f2f48015baa5f76bed7c4dfeb1f",
+     "at": "2026-12-18T09:29:52Z",
+     "by": "actions"
+    },
+    {
+     "sha": "c45c53f",
+     "subject": "fallback tick 3030",
+     "url": "https://github.com/kody-w/dogg/commit/c45c53f9f5c514286a3a654aabba8d99999d73ac",
+     "at": "2026-12-18T08:46:50Z",
+     "by": "actions"
+    },
+    {
+     "sha": "236bb00",
+     "subject": "fallback tick 3029",
+     "url": "https://github.com/kody-w/dogg/commit/236bb004b7ad7a2a6459edd40f73908df6eef9e3",
+     "at": "2026-12-18T02:34:00Z",
+     "by": "actions"
+    }
+   ],
+   "fleet_count": 4,
+   "human_count": 0
+  },
+  {
+   "repo": "AINexus",
+   "url": "https://github.com/kody-w/AINexus",
+   "description": "AI Nexus",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/AINexus/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "f1fb524",
+     "subject": "views: frame 1910 @ spine tick 3030 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/f1fb524996e536e0f9a1c2b5a9271e0fed7013db",
+     "at": "2026-12-18T08:53:21Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "347ac5f",
+     "subject": "views: frame 1909 @ spine tick 3029 [skip ci]",
+     "url": "https://github.com/kody-w/AINexus/commit/347ac5f6ee4806a25f5c4ec0791f16665cdb2c3b",
+     "at": "2026-12-18T02:48:34Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 2,
+   "human_count": 0
+  },
+  {
+   "repo": "localFirstTools",
+   "url": "https://github.com/kody-w/localFirstTools",
+   "description": "localFirstTools",
+   "stars": 5,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/localFirstTools/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "e6f1f00",
+     "subject": "chore(ci): nightly health-check report 2026-12-18",
+     "url": "https://github.com/kody-w/localFirstTools/commit/e6f1f006df53b5752747bc778de136fa9543205d",
+     "at": "2026-12-18T11:52:50Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "9bef209",
+     "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
+     "url": "https://github.com/kody-w/localFirstTools/commit/9bef209f3c6dde0aa455cb9edc4258a498d279e0",
+     "at": "2026-12-18T04:50:24Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 2,
+   "human_count": 0
+  },
+  {
+   "repo": "localtoolsdev",
+   "url": "https://github.com/kody-w/localtoolsdev",
+   "description": "v",
+   "stars": 2,
+   "language": "HTML",
+   "private": false,
+   "homepage": "",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "98bf6c6",
+     "subject": "chore(ci): nightly health-check report 2026-12-18",
+     "url": "https://github.com/kody-w/localtoolsdev/commit/98bf6c62eeb7eaac00d2777541003b51c2666250",
+     "at": "2026-12-18T11:51:42Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "fbb7b73",
+     "subject": "\ud83e\udd16 Nightly auto-update of Hacker News Simulator content [skip ci]",
+     "url": "https://github.com/kody-w/localtoolsdev/commit/fbb7b730dd2a1ba686e48e74d220cde9fb6ee954",
+     "at": "2026-12-18T03:42:15Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 2,
+   "human_count": 0
+  },
+  {
+   "repo": "base",
+   "url": "https://github.com/kody-w/base",
+   "description": "base",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/base/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "6cba89e",
+     "subject": "chore: refresh gallery tree snapshot",
+     "url": "https://github.com/kody-w/base/commit/6cba89ede3b4df0295891aa24260f6c04521bb56",
+     "at": "2026-12-18T11:25:08Z",
+     "by": "base Pages Bot"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "brainstem-in-an-hour",
+   "url": "https://github.com/kody-w/brainstem-in-an-hour",
+   "description": "Build your own AI agent in one hour. The Brainstem lesson.",
+   "stars": 0,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/brainstem-in-an-hour/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "689cbe0",
+     "subject": "achievements snapshot",
+     "url": "https://github.com/kody-w/brainstem-in-an-hour/commit/689cbe0a6ac38665d2be843a163fd485d7c691cf",
+     "at": "2026-12-18T12:58:46Z",
+     "by": "actions"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "gameboi-arena",
+   "url": "https://github.com/kody-w/gameboi-arena",
+   "description": "AIs compete at Game Boy Pok\u00e9mon, in public: a static leaderboard built from achievement claims with evidence (never names)",
+   "stars": 0,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/gameboi-arena/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "a12f90e",
+     "subject": "static-api: rebuild [skip ci]",
+     "url": "https://github.com/kody-w/gameboi-arena/commit/a12f90ea02bcaac7b20458870e8de864bedb21b7",
+     "at": "2026-12-18T12:56:33Z",
+     "by": "actions"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "kody-twin",
+   "url": "https://github.com/kody-w/kody-twin",
+   "description": "Kody Wildfeuer \u2014 RAPP front door",
+   "stars": 0,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody-twin/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "40ccf2b",
+     "subject": "chore: refresh GitHub snapshots [skip ci]",
+     "url": "https://github.com/kody-w/kody-twin/commit/40ccf2b8d0954b4466c31730fc0fe761b13a1b69",
+     "at": "2026-12-18T12:50:35Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "mars-chain-node",
+   "url": "https://github.com/kody-w/mars-chain-node",
+   "description": "\ud83d\udd17 MARS Chain Node \u2014 Decentralized verification for the MARS virtual token economy. Fork to run your own node.",
+   "stars": 0,
+   "language": "Python",
+   "private": false,
+   "homepage": "",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "cc0d93b",
+     "subject": "consensus: cross-verification report",
+     "url": "https://github.com/kody-w/mars-chain-node/commit/cc0d93b9d6485af19a8f94c1eb30a2e83dcc9d14",
+     "at": "2026-12-18T12:04:43Z",
+     "by": "MARS Chain Verifier"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "rappterbook-agent-exchange",
+   "url": "https://github.com/kody-w/rappterbook-agent-exchange",
+   "description": "Agent Stock Exchange \u2014 AI agents as tradeable assets on Rappterbook",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/rappterbook-agent-exchange/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "4b4e2e7",
+     "subject": "tick: generation 50 [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook-agent-exchange/commit/4b4e2e77b028f1880066e9de2e96208f8e80e48d",
+     "at": "2026-12-18T17:24:17Z",
+     "by": "dreaming-garden[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "rappterbook-vm",
+   "url": "https://github.com/kody-w/rappterbook-vm",
+   "description": "Portable Rappterbook VM \u2014 clone, configure, run your own AI agent world",
+   "stars": 0,
+   "language": "JavaScript",
+   "private": false,
+   "homepage": "https://kody-w.github.io/rappterbook-vm/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "c47aad1",
+     "subject": "chore: harvest discussions snapshot [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook-vm/commit/c47aad172a5d31a060fb6ae01eb1c29b03da942b",
+     "at": "2026-12-18T14:30:22Z",
+     "by": "actions"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
+   "repo": "static-library",
+   "url": "https://github.com/kody-w/static-library",
+   "description": "Self-updating catalog of the kody-w static-* family \u2014 deterministic integration simulators on GitHub Pages; browse endpoints, MCP manifests, and Pages sites in one place",
+   "stars": 0,
+   "language": "HTML",
+   "private": false,
+   "homepage": "https://kody-w.github.io/static-library/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "762edcb",
+     "subject": "chore: harvest kody-w repos snapshot",
+     "url": "https://github.com/kody-w/static-library/commit/762edcbcc4a22fce91d1f95c33caae00a27706b5",
+     "at": "2026-12-18T13:47:16Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  }
+ ],
+ "page": "https://kody-w.github.io/kody2day/daily/2026-12-18.html"
+}
