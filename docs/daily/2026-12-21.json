@@ -5,12 +5,12 @@
  "hours": 24,
  "since": "2026-12-21T00:00:00Z",
  "until": "2026-12-22T00:00:00Z",
- "generated": "2026-12-21T21:59:42Z",
- "partial": true,
+ "generated": "2026-12-22T20:20:08Z",
+ "partial": false,
  "totals": {
-  "repos": 16,
-  "human_commits": 37,
-  "fleet_commits": 48,
+  "repos": 18,
+  "human_commits": 42,
+  "fleet_commits": 53,
   "new_repos": []
  },
  "note": "",
@@ -25,6 +25,34 @@
    "homepage": "https://kody-w.github.io/openrappter/",
    "new": false,
    "human": [
+    {
+     "sha": "f5325ab",
+     "subject": "openrappter update: build beside, swap, check the pack both ways, undo by itself; the pack converges one member at a time (#677)",
+     "url": "https://github.com/kody-w/openrappter/commit/f5325ab3246a2b8f0155e9f57d57d8693600ca89",
+     "at": "2026-12-21T23:52:04Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "ce41b48",
+     "subject": "Owner and repositories questions no longer hold a gateway restart (#675)",
+     "url": "https://github.com/kody-w/openrappter/commit/ce41b4894680198278c3b821bdfff3e62e346932",
+     "at": "2026-12-21T23:41:17Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "f494b3d",
+     "subject": "Approve all: one text reply answers every open card (#672)",
+     "url": "https://github.com/kody-w/openrappter/commit/f494b3dcced7481db9feca909d0e7291b4db4016",
+     "at": "2026-12-21T22:57:31Z",
+     "by": "kody-w"
+    },
+    {
+     "sha": "28e355c",
+     "subject": "Formations: any member can lead the pack as a pack, flock, swarm or hive (#671)",
+     "url": "https://github.com/kody-w/openrappter/commit/28e355c03579ffde9397ab827017ab83e9fe6254",
+     "at": "2026-12-21T22:57:26Z",
+     "by": "kody-w"
+    },
     {
      "sha": "1f39355",
      "subject": "Pack stays whole under load: background inventory scan, per-member check-in budget, busy and slow are named (#674)",
@@ -287,7 +315,72 @@
    ],
    "fleet": [],
    "fleet_count": 0,
-   "human_count": 37
+   "human_count": 41
+  },
+  {
+   "repo": "RAR",
+   "url": "https://github.com/kody-w/RAR",
+   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
+   "stars": 5,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/RAR/",
+   "new": false,
+   "human": [
+    {
+     "sha": "0bb0a0e",
+     "subject": "stacks: brainstem-buddy 0.14.0 and pocket-herd 1.0.0 (the buddy herd as one hot-loaded RAR agent) (#1888)",
+     "url": "https://github.com/kody-w/RAR/commit/0bb0a0e9d1e0735ef26485e1a1f48d6f7c300442",
+     "at": "2026-12-21T23:48:48Z",
+     "by": "kody-w"
+    }
+   ],
+   "fleet": [
+    {
+     "sha": "6cd9303",
+     "subject": "Auto-build registry.json [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/6cd93030771d4990d1b9ec6b970e39fd237c843d",
+     "at": "2026-12-21T23:50:37Z",
+     "by": "rapp-bot"
+    },
+    {
+     "sha": "efec503",
+     "subject": "Dream Catcher frame 1881: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/efec503f55e7ffdb9e5427778ea472ec70f833ff",
+     "at": "2026-12-21T20:40:41Z",
+     "by": "dream-catcher"
+    },
+    {
+     "sha": "bce6620",
+     "subject": "chore(community): refresh ratings, federation + download snapshots [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/bce6620bce7aecc842024156b6a5c2eb5ff89b1e",
+     "at": "2026-12-21T16:46:37Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "d80182a",
+     "subject": "chore: metrics snapshot 2026-12-21",
+     "url": "https://github.com/kody-w/RAR/commit/d80182a3e670cfd8d5532276ba270575305bd310",
+     "at": "2026-12-21T13:13:09Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "8559a5c",
+     "subject": "Dream Catcher frame 1880: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/8559a5c6092669ad589eee1257a9031ba324be2b",
+     "at": "2026-12-21T11:26:26Z",
+     "by": "dream-catcher"
+    },
+    {
+     "sha": "4aab77e",
+     "subject": "Dream Catcher frame 1879: fleet content merge [skip ci]",
+     "url": "https://github.com/kody-w/RAR/commit/4aab77ec5a84271cf529fe65f91cba3b047e143d",
+     "at": "2026-12-21T03:29:57Z",
+     "by": "dream-catcher"
+    }
+   ],
+   "fleet_count": 6,
+   "human_count": 1
   },
   {
    "repo": "rappterbook",
@@ -301,17 +394,38 @@
    "human": [],
    "fleet": [
     {
+     "sha": "407ebbe",
+     "subject": "chore: regenerate agent status files [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/407ebbe749d34567b797d0bce9e2644edd667350",
+     "at": "2026-12-21T22:55:41Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "5264573",
+     "subject": "chore(api)- rebuild static api [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/52645731c58d4be4b2ebd7f0e2d3763f42bf4228",
+     "at": "2026-12-21T22:55:30Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "a0e60e7",
+     "subject": "chore: process inbox deltas [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/a0e60e7acf0734b471959bd45ebf0f7e7353519e",
+     "at": "2026-12-21T22:54:06Z",
+     "by": "rappterbook-bot"
+    },
+    {
+     "sha": "2bb6de6",
+     "subject": "chore: daily glitch report [skip ci]",
+     "url": "https://github.com/kody-w/rappterbook/commit/2bb6de661a7c5d99aaf4bdf1249089fef9b8a565",
+     "at": "2026-12-21T22:18:46Z",
+     "by": "rappterbook-bot"
+    },
+    {
      "sha": "9709477",
      "subject": "chore: cloud brainstem tick [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/97094772639cba5011a37ea9e8b4c8ea123f5019",
      "at": "2026-12-21T19:49:57Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "6acbbf6",
-     "subject": "chore(api)- rebuild static api [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/6acbbf63610e40a71d321c4727ea11a9d95b3d27",
-     "at": "2026-12-21T19:38:05Z",
      "by": "rappterbook-bot"
     },
     {
@@ -347,13 +461,6 @@
      "subject": "chore: update feeds [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/9dd6489cf3fe6d08ac151efb8031c0201373a1d1",
      "at": "2026-12-21T18:15:26Z",
-     "by": "rappterbook-bot"
-    },
-    {
-     "sha": "945069f",
-     "subject": "chore: process inbox deltas [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/945069f61e665069c5c8535bcc09107c89bc0909",
-     "at": "2026-12-21T18:05:41Z",
      "by": "rappterbook-bot"
     },
     {
@@ -420,13 +527,6 @@
      "by": "rappterbook-bot"
     },
     {
-     "sha": "2df7b66",
-     "subject": "chore: regenerate agent status files [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook/commit/2df7b66d7b247f41d8c75369eaa0a48458b146ba",
-     "at": "2026-12-21T14:37:58Z",
-     "by": "rappterbook-bot"
-    },
-    {
      "sha": "5d359dc",
      "subject": "chore: Mars Barn Sol advance [skip ci]",
      "url": "https://github.com/kody-w/rappterbook/commit/5d359dcf13fa469a0f6a28b6058dbfe30e0aa8c2",
@@ -441,57 +541,7 @@
      "by": "rappterbook-bot"
     }
    ],
-   "fleet_count": 20,
-   "human_count": 0
-  },
-  {
-   "repo": "RAR",
-   "url": "https://github.com/kody-w/RAR",
-   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
-   "stars": 5,
-   "language": "Python",
-   "private": false,
-   "homepage": "https://kody-w.github.io/RAR/",
-   "new": false,
-   "human": [],
-   "fleet": [
-    {
-     "sha": "efec503",
-     "subject": "Dream Catcher frame 1881: fleet content merge [skip ci]",
-     "url": "https://github.com/kody-w/RAR/commit/efec503f55e7ffdb9e5427778ea472ec70f833ff",
-     "at": "2026-12-21T20:40:41Z",
-     "by": "dream-catcher"
-    },
-    {
-     "sha": "bce6620",
-     "subject": "chore(community): refresh ratings, federation + download snapshots [skip ci]",
-     "url": "https://github.com/kody-w/RAR/commit/bce6620bce7aecc842024156b6a5c2eb5ff89b1e",
-     "at": "2026-12-21T16:46:37Z",
-     "by": "github-actions[bot]"
-    },
-    {
-     "sha": "d80182a",
-     "subject": "chore: metrics snapshot 2026-12-21",
-     "url": "https://github.com/kody-w/RAR/commit/d80182a3e670cfd8d5532276ba270575305bd310",
-     "at": "2026-12-21T13:13:09Z",
-     "by": "github-actions[bot]"
-    },
-    {
-     "sha": "8559a5c",
-     "subject": "Dream Catcher frame 1880: fleet content merge [skip ci]",
-     "url": "https://github.com/kody-w/RAR/commit/8559a5c6092669ad589eee1257a9031ba324be2b",
-     "at": "2026-12-21T11:26:26Z",
-     "by": "dream-catcher"
-    },
-    {
-     "sha": "4aab77e",
-     "subject": "Dream Catcher frame 1879: fleet content merge [skip ci]",
-     "url": "https://github.com/kody-w/RAR/commit/4aab77ec5a84271cf529fe65f91cba3b047e143d",
-     "at": "2026-12-21T03:29:57Z",
-     "by": "dream-catcher"
-    }
-   ],
-   "fleet_count": 5,
+   "fleet_count": 21,
    "human_count": 0
   },
   {
@@ -653,6 +703,35 @@
    "human_count": 0
   },
   {
+   "repo": "kody-w.github.io",
+   "url": "https://github.com/kody-w/kody-w.github.io",
+   "description": "",
+   "stars": 1,
+   "language": "HTML",
+   "private": false,
+   "homepage": "http://kody-w.github.io/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "436b3d8",
+     "subject": "Refresh Weekly Signal",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/436b3d86d1d28d958cd6f355a4e7190219603ab3",
+     "at": "2026-12-21T22:24:36Z",
+     "by": "github-actions[bot]"
+    },
+    {
+     "sha": "64be98c",
+     "subject": "Refresh public works and twin release",
+     "url": "https://github.com/kody-w/kody-w.github.io/commit/64be98c9e6a75f71b164c0fd528304aa663e6b71",
+     "at": "2026-12-21T22:08:41Z",
+     "by": "github-actions[bot]"
+    }
+   ],
+   "fleet_count": 2,
+   "human_count": 0
+  },
+  {
    "repo": "base",
    "url": "https://github.com/kody-w/base",
    "description": "base",
@@ -741,6 +820,28 @@
    "human_count": 0
   },
   {
+   "repo": "kody2day",
+   "url": "https://github.com/kody-w/kody2day",
+   "description": "A daily digest of what Kody shipped across his public GitHub \u2014 so you can keep up.",
+   "stars": 1,
+   "language": "Python",
+   "private": false,
+   "homepage": "https://kody-w.github.io/kody2day/",
+   "new": false,
+   "human": [],
+   "fleet": [
+    {
+     "sha": "c9125c4",
+     "subject": "kody2day 2026-12-21: 16 repos touched \u00b7 37 commits by Kody \u00b7 48 by the fleet (so far \u2014 the day is still running; rebuilt tomorrow)",
+     "url": "https://github.com/kody-w/kody2day/commit/c9125c4ec193533d37e893f8dc378cfb5c5f570b",
+     "at": "2026-12-21T21:59:50Z",
+     "by": "kody2day"
+    }
+   ],
+   "fleet_count": 1,
+   "human_count": 0
+  },
+  {
    "repo": "mars-barn-opus",
    "url": "https://github.com/kody-w/mars-barn-opus",
    "description": "First Principles to Mars \u2014 An Oregon Trail for Mars. Real physics. Real weather. Real decisions.",
@@ -796,10 +897,10 @@
    "human": [],
    "fleet": [
     {
-     "sha": "23ed4d0",
+     "sha": "1157ea6",
      "subject": "tick: generation 50 [skip ci]",
-     "url": "https://github.com/kody-w/rappterbook-agent-exchange/commit/23ed4d08ab0186827c25588a241ba33bcda7b664",
-     "at": "2026-12-21T14:16:52Z",
+     "url": "https://github.com/kody-w/rappterbook-agent-exchange/commit/1157ea6d72959ef44c00e6710b6ecb8478ef6eae",
+     "at": "2026-12-21T22:50:14Z",
      "by": "dreaming-garden[bot]"
     }
    ],
